@@ -11,8 +11,12 @@ final readonly class Route
     private array $Names;
 
     /** @param list<string> $Methods */
-    public function __construct(public array $Methods, public string $Path, public \Closure $Handler)
-    {
+    public function __construct(
+        public array $Methods,
+        public string $Path,
+        public \Closure $Handler,
+        public ?string $Name = null,
+    ) {
         if ($Path === '' || $Path[0] !== '/') { throw new \InvalidArgumentException('Route must start with /.'); }
         $Parts = preg_split('/(\{[A-Za-z_][A-Za-z0-9_]*\})/', $Path, -1, PREG_SPLIT_DELIM_CAPTURE);
         if ($Parts === false) { throw new \InvalidArgumentException('Invalid route pattern.'); }
@@ -36,5 +40,18 @@ final readonly class Route
         $Params = [];
         foreach ($this->Names as $Index => $Name) { $Params[$Name] = rawurldecode($Values[$Index + 1]); }
         return $Params;
+    }
+
+    /** @param array<string,scalar> $Parameters */
+    public function Generate(array $Parameters): string
+    {
+        $Path = $this->Path;
+        foreach ($this->Names as $Name) {
+            if (!isset($Parameters[$Name]) || !is_scalar($Parameters[$Name])) {
+                throw new \InvalidArgumentException('Missing route parameter: ' . $Name);
+            }
+            $Path = str_replace('{' . $Name . '}', rawurlencode((string) $Parameters[$Name]), $Path);
+        }
+        return $Path;
     }
 }
