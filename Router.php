@@ -49,14 +49,14 @@ final class Router
         foreach ($this->Routes as $Route) {
             $Parameters = $Route->MatchPath($Path);
             if ($Parameters !== null && in_array($Normalized, $Route->Methods, true)) {
-                return new RouteMatch($Route->Handler, $Parameters);
+                return new RouteMatch($Route->Handler, $Parameters, $Route->Name, $Route->Path);
             }
         }
         if ($Normalized === 'HEAD') {
             foreach ($this->Routes as $Route) {
                 $Parameters = $Route->MatchPath($Path);
                 if ($Parameters !== null && in_array('GET', $Route->Methods, true)) {
-                    return new RouteMatch($Route->Handler, $Parameters);
+                    return new RouteMatch($Route->Handler, $Parameters, $Route->Name, $Route->Path);
                 }
             }
         }
