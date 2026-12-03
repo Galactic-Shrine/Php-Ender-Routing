@@ -42,7 +42,18 @@ final readonly class Route
         return $Params;
     }
 
-    /** @param array<string,scalar> $Parameters */
+    private static function AssertQuery(array $Values, int $Depth = 0): void
+    {
+        if ($Depth > 16) { throw new \InvalidArgumentException('URL query nesting too deep.'); }
+        foreach ($Values as $Value) {
+            if (is_array($Value)) { self::AssertQuery($Value, $Depth + 1); }
+            elseif ($Value !== null && (!is_scalar($Value) || is_float($Value) && !is_finite($Value))) {
+                throw new \InvalidArgumentException('URL query values must be finite scalars, arrays or null.');
+            }
+        }
+    }
+
+    /** @param array<string,mixed> $Parameters Route values plus optional query values and _fragment. */
     public function Generate(array $Parameters): string
     {
         $Path = $this->Path;
@@ -52,6 +63,12 @@ final readonly class Route
             }
             $Path = str_replace('{' . $Name . '}', rawurlencode((string) $Parameters[$Name]), $Path);
         }
-        return $Path;
+        $Query = array_diff_key($Parameters, array_fill_keys($this->Names, true));
+        $Fragment = $Query['_fragment'] ?? null;
+        unset($Query['_fragment']);
+        if ($Fragment !== null && !is_scalar($Fragment)) { throw new \InvalidArgumentException('URL fragment must be scalar.'); }
+        self::AssertQuery($Query);
+        $Encoded = http_build_query($Query, '', '&', PHP_QUERY_RFC3986);
+        return $Path . ($Encoded === '' ? '' : '?' . $Encoded) . ($Fragment === null ? '' : '#' . rawurlencode((string)$Fragment));
     }
 }
