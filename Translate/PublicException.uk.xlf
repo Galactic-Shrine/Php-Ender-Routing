@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="uk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>Не знайдено</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>Ім&#x27;яний маршрут не доступний.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>Оголошено маршрут відсутній його шлях, ім&#x27;я або HTTP-методи.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>Фрагмент URL недійсний.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>Маршрут вимагає принаймні одного способу HTTP.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>Назва маршруту недійсна або вже у використанні.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>Маршрут декларує той самий параметр більше одного разу.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>Необхідний параметр маршруту відсутній.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>Шлях маршруту повинен починатися з вії.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>Візерунок маршруту недійсний.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>Запит URL містить непідтримуваний значення.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>Запит URL містить занадто багато рівнів гніздування.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ne e e e",
+  "ender.routing.name_unknown": "D'aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul a",
+  "ender.routing.attribute_invalid": "Un roth declared is missing its path, name, or HTTP methods.",
+  "ender.routing.fragment_invalid": "D'Url-Fragment e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.routing.method_required": "D'un methode HTTP e dat e dat e dat e dat.",
+  "ender.routing.name_invalid_or_duplicate": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.routing.parameter_duplicate": "Route declares the same parameter more than once (Route declares the same parameter more than once).",
+  "ender.routing.parameter_missing": "Un paramèter de route qu'il e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.routing.path_invalid": "Sa' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e' e",
+  "ender.routing.pattern_invalid": "Route patterns e'u an invalid.",
+  "ender.routing.query_invalid": "D'Url query e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail.",
+  "ender.routing.query_too_deep": "D'Url query e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail."
+}

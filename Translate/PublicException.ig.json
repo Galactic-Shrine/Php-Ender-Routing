@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ọ dịghị",
+  "ender.routing.name_unknown": "The nnukwu ụzọ bụghị na-enye.",
+  "ender.routing.attribute_invalid": "Ọ bụrụ na a na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.",
+  "ender.routing.fragment_invalid": "The URL fragment bụ na-egosi.",
+  "ender.routing.method_required": "Ọ bụrụ na ị na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.",
+  "ender.routing.name_invalid_or_duplicate": "The route name is invalid or already in use. - N'ihi ya, ọ bụ na-eji na ọ bụ na ọ bụ na ọ bụ na ọ bụ na ọ bụ na ọ bụ.",
+  "ender.routing.parameter_duplicate": "The route declares the same parameter ọ bụla na-akpọ.",
+  "ender.routing.parameter_missing": "Ọ bụrụ na ị na-ekwu a na-ekwu a na-ekwu a na-ekwu a.",
+  "ender.routing.path_invalid": "N'ihi na ọ na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.",
+  "ender.routing.pattern_invalid": "The road pattern bụ na-anọgide.",
+  "ender.routing.query_invalid": "The URL kwere na-akpọ ihe na-akpọ.",
+  "ender.routing.query_too_deep": "The URL kwere na-enye ọtụtụ n'ime n'ime n'ime."
+}

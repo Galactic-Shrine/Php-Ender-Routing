@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Haikupatikana",
+  "ender.routing.name_unknown": "Njia ya jina haiwezi kupatikana.",
+  "ender.routing.attribute_invalid": "Njia iliyotangazwa haipo njia yake, jina, au mbinu za HTTP.",
+  "ender.routing.fragment_invalid": "Sehemu ya URL ni batili.",
+  "ender.routing.method_required": "Njia hii inahitaji angalau njia moja ya HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Jina la njia ni batili au tayari linatumika.",
+  "ender.routing.parameter_duplicate": "Njia hiyo inatangaza parameter sawa zaidi ya mara moja.",
+  "ender.routing.parameter_missing": "Njia ya parameter inahitajika haipo.",
+  "ender.routing.path_invalid": "Njia ya kupanda lazima kuanza na mbegu.",
+  "ender.routing.pattern_invalid": "Njia ya mkato ni batili.",
+  "ender.routing.query_invalid": "Suala la URL lina thamani isiyosaidiwa.",
+  "ender.routing.query_too_deep": "Suala la URL lina viwango vingi vya viota."
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">לא מצא</text>
+  <text key="ender.routing.name_unknown">אין די רקע אין די רקע.</text>
+  <text key="ender.routing.attribute_invalid">די באַצאָלן פּרייַנט איז א פּרייַנט פּרייַנט, שם, אָדער HTTP מערכות.</text>
+  <text key="ender.routing.fragment_invalid">די URL קטע איז אפקט.</text>
+  <text key="ender.routing.method_required">די פּרייַז איז זקוק לפחות אַ HTTP שיטה.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">דער שמו של שביל איז אפקטן או כבר אין שימוש.</text>
+  <text key="ender.routing.parameter_duplicate">דעריבער האט דעריבער דעריבער דעריבער דעריבער דעריבער דעריבער דעריבער דעריבער דעריבער.</text>
+  <text key="ender.routing.parameter_missing">אין די דרישה פרמטר.</text>
+  <text key="ender.routing.path_invalid">דער דרכה חייב להתחיל עם סלאש.</text>
+  <text key="ender.routing.pattern_invalid">דער דרכים אין פאַל.</text>
+  <text key="ender.routing.query_invalid">די URL query אין אַ ערך אין אַ תמיכה.</text>
+  <text key="ender.routing.query_too_deep">די URL שוארי האט די רמות של ניסטאנג.</text>
+</translations>

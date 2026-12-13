@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">لم يعثر عليه</text>
+  <text key="ender.routing.name_unknown">الطريق المسمى غير متاح</text>
+  <text key="ender.routing.attribute_invalid">ينقص المسار المُعرّف مساره أو اسمه أو طرق HTTP الخاصة به.</text>
+  <text key="ender.routing.fragment_invalid">شظية (يورل) باطلة</text>
+  <text key="ender.routing.method_required">ويتطلب الطريق على الأقل أسلوباً واحداً من أساليب مكافحة الاتجار بالبشر.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">اسم الطريق باطل أو مستعمل بالفعل</text>
+  <text key="ender.routing.parameter_duplicate">الطريق يعلن نفس البارامترات أكثر من مرة</text>
+  <text key="ender.routing.parameter_missing">مُسعف الطريق المُطلَب مفقود</text>
+  <text key="ender.routing.path_invalid">طريق الطريق يجب أن يبدأ بضربة</text>
+  <text key="ender.routing.pattern_invalid">نمط الطريق غير صحيح.</text>
+  <text key="ender.routing.query_invalid">تتضمن معلمات عنوان URL قيمة غير مدعومة.</text>
+  <text key="ender.routing.query_too_deep">تتضمن معلمات عنوان URL مستويات تداخل كثيرة جدًا.</text>
+</translations>

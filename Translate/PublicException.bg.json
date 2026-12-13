@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Не е открито",
+  "ender.routing.name_unknown": "Назованият маршрут е недостъпен.",
+  "ender.routing.attribute_invalid": "Обявеният маршрут липсва пътя, името или методите на HTTP.",
+  "ender.routing.fragment_invalid": "Парчето URL е невалидно.",
+  "ender.routing.method_required": "Маршрутът изисква поне един метод на HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Името на маршрута е невалидно или вече се използва.",
+  "ender.routing.parameter_duplicate": "Маршрутът декларира същия параметър повече от веднъж.",
+  "ender.routing.parameter_missing": "Липсва необходим параметър на маршрута.",
+  "ender.routing.path_invalid": "Пътят трябва да започне с наклон.",
+  "ender.routing.pattern_invalid": "Маршрутът е невалиден.",
+  "ender.routing.query_invalid": "Запитването за URL съдържа неподдържана стойност.",
+  "ender.routing.query_too_deep": "Запитването за URL съдържа твърде много нива на гнездене."
+}

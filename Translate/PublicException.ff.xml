@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Mo Di Mi</text>
+  <text key="ender.routing.name_unknown">Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi, Wadi.</text>
+  <text key="ender.routing.attribute_invalid">HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP, HTTP</text>
+  <text key="ender.routing.fragment_invalid">URL fragmenti neel.</text>
+  <text key="ender.routing.method_required">HTTP، HTTP، HTTP، HTTP، HTTP، HTTP، HTTP، HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi, Madi.</text>
+  <text key="ender.routing.parameter_duplicate">Route declares the same parameter more than once.</text>
+  <text key="ender.routing.parameter_missing">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.routing.path_invalid">Route باید با یک slash شروع شود.</text>
+  <text key="ender.routing.pattern_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.routing.query_invalid">URL kweri a no a no a no a no a no a.</text>
+  <text key="ender.routing.query_too_deep">URL kweri a ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba</text>
+</translations>

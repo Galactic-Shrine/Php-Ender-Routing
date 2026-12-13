@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ez da aurkitu</text>
+  <text key="ender.routing.name_unknown">Izendatutako bidea ez dago erabilgarri.</text>
+  <text key="ender.routing.attribute_invalid">Bide deklaratu bat falta da bere bide, izen edo HTTP metodoetan.</text>
+  <text key="ender.routing.fragment_invalid">URL zatia ez da baliozkoa.</text>
+  <text key="ender.routing.method_required">Bideak HTTP metodo bat behar du gutxienez.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Bidearen izena ez da baliozkoa edo jadanik erabilita dago.</text>
+  <text key="ender.routing.parameter_duplicate">Bideak parametro bera behin baino gehiagotan adierazten du.</text>
+  <text key="ender.routing.parameter_missing">Ibilbidearen parametro bat falta da.</text>
+  <text key="ender.routing.path_invalid">Bideak barra batekin hasi behar du.</text>
+  <text key="ender.routing.pattern_invalid">Bide-eredua ez da baliozkoa.</text>
+  <text key="ender.routing.query_invalid">URL kontsultak onartzen ez den balioa dauka.</text>
+  <text key="ender.routing.query_too_deep">URL kontsultak habia egiteko maila gehiegi ditu.</text>
+</translations>

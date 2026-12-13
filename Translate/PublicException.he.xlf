@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="he" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>לא נמצאו</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>הדרך נקראת אינה זמינה.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>נתיב מוכר חסר את דרכו, שם או שיטות HTTP.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>קטע ה-URL הוא בלתי חוקי.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>המסלול דורש לפחות שיטת HTTP אחת.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>שם המסלול הוא לא חוקי או כבר בשימוש.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>הדרך מכריזה על אותו פרמטר יותר מפעם אחת.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>פרמטר נתיב הכרחי חסר.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>הנתיב חייב להתחיל עם slash.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>דפוס המסלול הוא לא חוקי.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>שאילתת ה-URL מכילה ערך לא נתמך.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>שאילתת כתובת האתר מכילה יותר מדי רמות של קינון.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

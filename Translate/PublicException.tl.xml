@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Hindi Nasumpungan</text>
+  <text key="ender.routing.name_unknown">Walang makuhang pangalan sa ruta.</text>
+  <text key="ender.routing.attribute_invalid">Ang isang ipinahayag na ruta ay nawawala sa landas, pangalan, o pamamaraan ng HTTP nito.</text>
+  <text key="ender.routing.fragment_invalid">Walang bisa ang piraso ng URL.</text>
+  <text key="ender.routing.method_required">Ang ruta ay nangangailangan ng hindi bababa sa isang paraang HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Walang bisa o ginagamit na ang pangalan ng ruta.</text>
+  <text key="ender.routing.parameter_duplicate">Ang ruta ay nagpapahayag ng parehong parametro nang hindi lamang minsan.</text>
+  <text key="ender.routing.parameter_missing">Nawawala ang kinakailangang ruta para sa parameter.</text>
+  <text key="ender.routing.path_invalid">Ang ruta ay dapat magsimula sa pamamagitan ng pagyurak.</text>
+  <text key="ender.routing.pattern_invalid">Walang bisa ang direksiyon ng ruta.</text>
+  <text key="ender.routing.query_invalid">Ang URL query ay naglalaman ng hindi suportadong halaga.</text>
+  <text key="ender.routing.query_too_deep">Ang URL query ay naglalaman ng napakaraming antas ng pangingitlog.</text>
+</translations>

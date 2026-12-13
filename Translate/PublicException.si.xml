@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">හොයාගන්න බැරි</text>
+  <text key="ender.routing.name_unknown">නමැති මාර්ගය ලබා ගත නොහැකි වේ.</text>
+  <text key="ender.routing.attribute_invalid">ප් රකාශන මාර්ගය ඔහුගේ මාර්ගය, නම, හෝ HTTP ක්රම අහිමි වේ.</text>
+  <text key="ender.routing.fragment_invalid">URL ප්රතිඵල අසාර්ථකයි.</text>
+  <text key="ender.routing.method_required">HTTP ක් රමයක් අඩුම වශයෙන් එක ක් රමයක් අවශ් ය වේ.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">ගමන නම අසාර්ථක හෝ දැනටමත් භාවිත කරන ලදී.</text>
+  <text key="ender.routing.parameter_duplicate">එම මාර්ගය එක් වතාවක් වඩා එකම ප්රමාණාව ප්රකාශ කරයි.</text>
+  <text key="ender.routing.parameter_missing">අවශ් ය මාර්ගය ප්රමාණය අතුරුදහන් වේ.</text>
+  <text key="ender.routing.path_invalid">මාර්ගය ආරම්භ කරන්න ඕනෙ සලස් එකකින්.</text>
+  <text key="ender.routing.pattern_invalid">මාර්ගය අසාර්ථකයි.</text>
+  <text key="ender.routing.query_invalid">URL ප්රශ්නය ප්රශ්නය ප්රශ්නය ප්රශ්නය ප්රශ්නය ප්රශ්නය ප්රශ්නය ප්රශ්නය ප්රශ්නය.</text>
+  <text key="ender.routing.query_too_deep">URL ප්රශ්නය බොහෝ මට්ටම් නස් කිරීම ඇතුළත් වේ.</text>
+</translations>

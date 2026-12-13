@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Non trovato",
+  "ender.routing.name_unknown": "Il percorso denominato non è disponibile.",
+  "ender.routing.attribute_invalid": "Un percorso dichiarato manca il suo percorso, nome o metodi HTTP.",
+  "ender.routing.fragment_invalid": "Il frammento dell'URL non è valido.",
+  "ender.routing.method_required": "Il percorso richiede almeno un metodo HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Il nome del percorso non è valido o già in uso.",
+  "ender.routing.parameter_duplicate": "Il percorso dichiara lo stesso parametro più di una volta.",
+  "ender.routing.parameter_missing": "Manca un parametro di percorso richiesto.",
+  "ender.routing.path_invalid": "Il percorso deve iniziare con uno slash.",
+  "ender.routing.pattern_invalid": "Il modello di percorso non è valido.",
+  "ender.routing.query_invalid": "La query URL contiene un valore non supportato.",
+  "ender.routing.query_too_deep": "La query dell'URL contiene troppi livelli di nidificazione."
+}

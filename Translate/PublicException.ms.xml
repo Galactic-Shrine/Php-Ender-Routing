@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Tidak Ditemukan</text>
+  <text key="ender.routing.name_unknown">Rute yang dinamai tidak tersedia.</text>
+  <text key="ender.routing.attribute_invalid">Jalur A yang dinyatakan hilang dari jalur, nama, atau metode HTTPnya.</text>
+  <text key="ender.routing.fragment_invalid">Fragmen URL tidak sah.</text>
+  <text key="ender.routing.method_required">Jalur ini membutuhkan setidaknya satu metode HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Nama rute tidak sah atau sudah digunakan.</text>
+  <text key="ender.routing.parameter_duplicate">Rute ini menyatakan parameter yang sama lebih dari sekali.</text>
+  <text key="ender.routing.parameter_missing">Parameter rute yang diperlukan hilang.</text>
+  <text key="ender.routing.path_invalid">Jalur rute harus dimulai dengan garis miring.</text>
+  <text key="ender.routing.pattern_invalid">Pola rute tidak sah.</text>
+  <text key="ender.routing.query_invalid">Kueri URL berisi nilai yang tidak didukung.</text>
+  <text key="ender.routing.query_too_deep">Kueri URL berisi terlalu banyak tingkat bersarang.</text>
+</translations>

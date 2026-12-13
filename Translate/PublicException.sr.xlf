@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>Није пронађен</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>Названи пут није доступан.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>Декларисани пут недостаје свој пут, име, или ХТТП методе.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>УРЛ фрагмент је немогућ.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>У овом случају, потребно је најмање један HTTP метод.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>Име пута је немогуће или већ у употреби.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>Пут декларише исти параметар више од једном.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>Недостаје потребни параметар путовања.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>Путовање мора почети са слагањем.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>Патнички образац је немогућ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ekki fundið</text>
+  <text key="ender.routing.name_unknown">Námskeiðið er ekki til staðar.</text>
+  <text key="ender.routing.attribute_invalid">Ákvarðan leið er að missa leið, nafn, eða HTTP leiðir.</text>
+  <text key="ender.routing.fragment_invalid">Hugsanlegur URL er óþekkt.</text>
+  <text key="ender.routing.method_required">Á leiðinni þarf að minnsta kosti einn HTTP leið.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Nafn ferðarinnar er óþekkt eða er þegar í notkun.</text>
+  <text key="ender.routing.parameter_duplicate">Rútinn segir sömu parámeter meira en einu sinni.</text>
+  <text key="ender.routing.parameter_missing">Það er nauðsynleg leiðsreglur missað.</text>
+  <text key="ender.routing.path_invalid">Ferðin verður að byrja með slash.</text>
+  <text key="ender.routing.pattern_invalid">Rútmyndin er óþægilegt.</text>
+  <text key="ender.routing.query_invalid">URL spurningin inniheldur ekki stuðlað gildi.</text>
+  <text key="ender.routing.query_too_deep">The URL spurningin inniheldur of mörg stig af neytingu.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ti o ba</text>
+  <text key="ender.routing.name_unknown">Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+  <text key="ender.routing.attribute_invalid">A ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti.</text>
+  <text key="ender.routing.fragment_invalid">Awọn URL fọto ti wa ni ibamu.</text>
+  <text key="ender.routing.method_required">Iṣakoso ti o ti wa ni ọkan ninu awọn ọja HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Iṣakoso iṣakoso ni iṣakoso tabi ti wa ni iṣakoso.</text>
+  <text key="ender.routing.parameter_duplicate">Iṣakoso ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja.</text>
+  <text key="ender.routing.parameter_missing">A ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.routing.path_invalid">Lẹhin ti o ti wa ni ibamu pẹlu a slash.</text>
+  <text key="ender.routing.pattern_invalid">Iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</text>
+  <text key="ender.routing.query_invalid">Iṣakoso URL ni a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.routing.query_too_deep">Awọn URL iroyin ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa.</text>
+</translations>

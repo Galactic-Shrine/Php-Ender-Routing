@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Not Found</text>
+  <text key="ender.routing.name_unknown">The named route is unavailable.</text>
+  <text key="ender.routing.attribute_invalid">A declared route is missing its path, name, or HTTP methods.</text>
+  <text key="ender.routing.fragment_invalid">The URL fragment is invalid.</text>
+  <text key="ender.routing.method_required">The route requires at least one HTTP method.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">The route name is invalid or already in use.</text>
+  <text key="ender.routing.parameter_duplicate">The route declares the same parameter more than once.</text>
+  <text key="ender.routing.parameter_missing">A required route parameter is missing.</text>
+  <text key="ender.routing.path_invalid">The route path must start with a slash.</text>
+  <text key="ender.routing.pattern_invalid">The route pattern is invalid.</text>
+  <text key="ender.routing.query_invalid">The URL query contains an unsupported value.</text>
+  <text key="ender.routing.query_too_deep">The URL query contains too many levels of nesting.</text>
+</translations>

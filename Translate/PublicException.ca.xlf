@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ca" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>No s&#x27; ha trobat</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>La ruta anomenada no està disponible.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>Falta una ruta desada, nom o mètodes HTTP.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>El fragment d&#x27; URL no és vàlid.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>La ruta requereix almenys un mètode HTTP.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>El nom de la ruta no és vàlid o ja està en ús.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>La ruta declara el mateix paràmetre més d&#x27;una vegada.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>Falta un paràmetre de ruta requerit.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>La ruta ha de començar amb una barra.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>El patró de ruta no és vàlid.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>La consulta URL conté un valor no implementat.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>La consulta URL conté massa nivells de niu.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">არ ჩაწერილა</text>
+  <text key="ender.routing.name_unknown">გამოგზავნილია: 16 May 2018, 14:44 #517617 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.routing.attribute_invalid">A declared route is missing its path, name, or HTTP methods (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+  <text key="ender.routing.fragment_invalid">URL-ის ფუნქციონირება არასოდეს შეუძლია.</text>
+  <text key="ender.routing.method_required">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.routing.name_invalid_or_duplicate">გამოგზავნილია: 16 May 2018, 14:44 #517417 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.routing.parameter_duplicate">გამოგზავნილია: 16 May 2018, 14:44 #517617 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.routing.parameter_missing">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.routing.path_invalid">გამოგზავნილია: 16 May 2018, 14:44 #517617 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+  <text key="ender.routing.pattern_invalid">ტრანსპორტის გამოცდილება არასოდეს გაკეთებული.</text>
+  <text key="ender.routing.query_invalid">URL-ის მოთხოვნით არ არსებობს უსაფრთხო ღირებულება.</text>
+  <text key="ender.routing.query_too_deep">URL კითხვები შეგიძლიათ გააკეთოთ ძალიან ბევრი დონეზე.</text>
+</translations>

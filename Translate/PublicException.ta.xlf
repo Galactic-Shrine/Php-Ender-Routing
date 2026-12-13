@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ta" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>காணப்படவில்லை</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>பெயர்ச்சியான வழி கிடைக்கவில்லை.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>ஒரு அறிவிக்கப்பட்ட வழி, அதன் வழி, பெயர், அல்லது HTTP வழிமுறைகள் இழந்துள்ளது.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>URL பிரிவு தவறானது.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>இந்த வழிமுறைக்கு ஒரு HTTP வழிமுறை தேவைப்படுகிறது.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>* விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதலாம்.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>அதே வழிமுறையில் அதே வழிமுறையை பல முறை கூறுகிறது.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>தேவையான வழிமுறையின் ஒரு அம்சம் இழந்துள்ளது.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>வழிமுறையை ஒரு ஸ்பெஷல் மூலம் தொடங்க வேண்டும்.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>வழிகாட்டுதல்கள் அநியாயமானவை.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>URL கேள்வி ஒரு ஆதரவு இல்லாத மதிப்பு உள்ளது.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>URL கேள்வி நிறைய மின்னழுத்த நிலைகள் உள்ளன.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Nuk u gjet</text>
+  <text key="ender.routing.name_unknown">Rruga me emrin nuk është e disponueshme.</text>
+  <text key="ender.routing.attribute_invalid">Një rrugë e deklaruar po mungon shtegu, emri ose metodat e saj HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Fragmenti URL është i pavlefshëm.</text>
+  <text key="ender.routing.method_required">Rruga kërkon të paktën një metodë HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Emri i rrugës është i pavlefshëm ose tashmë është në përdorim.</text>
+  <text key="ender.routing.parameter_duplicate">Rruga deklaron parametrin e njejtë më shumë se një herë.</text>
+  <text key="ender.routing.parameter_missing">Mungon një parametër rruge i kërkuar.</text>
+  <text key="ender.routing.path_invalid">Rruga duhet të fillojë me një slash.</text>
+  <text key="ender.routing.pattern_invalid">Modeli i rrugës është i pavlefshëm.</text>
+  <text key="ender.routing.query_invalid">Kërkesa URL përmban një vlerë të pasuportuar.</text>
+  <text key="ender.routing.query_too_deep">Kërkesa URL përmban shumë nivele të folesë.</text>
+</translations>

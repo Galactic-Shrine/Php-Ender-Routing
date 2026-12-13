@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gd" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>Pàirt</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>Tha an ròid a tha thu fìor.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>Tha an ròte a tha an ròte, an ròte, an ròte, an ròte, an HTTP.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>Tha mi a dèanamh an HTTP Method.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>The route name is invalid or is already in use. (rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>Tha sin dìreach lazy a tha sin dìreach lazy.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>Tha e a dèanamh parameter.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>Tha an ròtin a tha an ròtin an ròtin.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>Dùn Dè an Trail is invalid.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>The URL query contain a &#x27;sùdhaich unsupported value.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>The URL query contain a &#x27;tòir a &#x27;tòir a &#x27;tòir.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

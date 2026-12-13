@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Tsy hita ny</text>
+  <text key="ender.routing.name_unknown">Ny lalana nomena dia tsy azo jerena.</text>
+  <text key="ender.routing.attribute_invalid">Ny lalana voafaritra dia tsy misy ny lalana, ny anarany, na ny fomba HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Ny tranonkala URL dia tsy azo atao.</text>
+  <text key="ender.routing.method_required">Ny lalana dia mitaky ny fomba iray amin&#x27;ny HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Ny anaran&#x27;ny lalana dia tsy misy na efa ampiasaina.</text>
+  <text key="ender.routing.parameter_duplicate">Ny lalana dia manambara ny parametr&#x27;ny samihafa mandritra ny fotoana iray.</text>
+  <text key="ender.routing.parameter_missing">Tsy misy ny fitaterana ara-dalàna ilaina.</text>
+  <text key="ender.routing.path_invalid">Ny lalana dia tsy maintsy manomboka amin&#x27;ny famindrana.</text>
+  <text key="ender.routing.pattern_invalid">Ny lalana lalana dia tsy misy.</text>
+  <text key="ender.routing.query_invalid">Ny fanontaniana URL dia misy ny valiny tsy voatery.</text>
+  <text key="ender.routing.query_too_deep">Ny fanontaniana URL dia ahitana tahirin-kevitra maromaro.</text>
+</translations>

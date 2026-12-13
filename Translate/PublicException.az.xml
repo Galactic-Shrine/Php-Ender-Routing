@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Qeydiyyat</text>
+  <text key="ender.routing.name_unknown">Adı marşrut mövcuddur.</text>
+  <text key="ender.routing.attribute_invalid">Qeyd olunan marşrut onun yolu, adı və ya HTTP üsulları itir.</text>
+  <text key="ender.routing.fragment_invalid">URL hissəsi qeyd edir.</text>
+  <text key="ender.routing.method_required">Rota ən azı bir HTTP metodu tələb edir.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">marşrut adı qeyd edilir və ya artıq istifadə.</text>
+  <text key="ender.routing.parameter_duplicate">marşrut eyni parametrlərini bir dəfə daha çox göstərir.</text>
+  <text key="ender.routing.parameter_missing">Təhlükəsiz marşrut parametrləri eksikdir.</text>
+  <text key="ender.routing.path_invalid">Rota yolu bir slash ilə başlamaq lazımdır.</text>
+  <text key="ender.routing.pattern_invalid">marşrut modeli qeyd edir.</text>
+  <text key="ender.routing.query_invalid">URL sorğu dəstəkləndirilmiş qiymət daxildir.</text>
+  <text key="ender.routing.query_too_deep">URL sorgusu nesting çox səviyyəsi var.</text>
+</translations>

@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Niet gevonden",
+  "ender.routing.name_unknown": "De genoemde route is niet beschikbaar.",
+  "ender.routing.attribute_invalid": "Een aangegeven route mist zijn pad, naam of HTTP-methoden.",
+  "ender.routing.fragment_invalid": "Het URL-fragment is ongeldig.",
+  "ender.routing.method_required": "De route vereist ten minste één HTTP methode.",
+  "ender.routing.name_invalid_or_duplicate": "De routenaam is ongeldig of reeds in gebruik.",
+  "ender.routing.parameter_duplicate": "De route verklaart meer dan eens dezelfde parameter.",
+  "ender.routing.parameter_missing": "Er ontbreekt een vereiste routeparameter.",
+  "ender.routing.path_invalid": "Het routepad moet beginnen met een schuine streep.",
+  "ender.routing.pattern_invalid": "Het routepatroon is ongeldig.",
+  "ender.routing.query_invalid": "De URL-query bevat een niet ondersteunde waarde.",
+  "ender.routing.query_too_deep": "De URL-query bevat te veel nestelen."
+}

@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ez da aurkitu",
+  "ender.routing.name_unknown": "Izendatutako bidea ez dago erabilgarri.",
+  "ender.routing.attribute_invalid": "Bide deklaratu bat falta da bere bide, izen edo HTTP metodoetan.",
+  "ender.routing.fragment_invalid": "URL zatia ez da baliozkoa.",
+  "ender.routing.method_required": "Bideak HTTP metodo bat behar du gutxienez.",
+  "ender.routing.name_invalid_or_duplicate": "Bidearen izena ez da baliozkoa edo jadanik erabilita dago.",
+  "ender.routing.parameter_duplicate": "Bideak parametro bera behin baino gehiagotan adierazten du.",
+  "ender.routing.parameter_missing": "Ibilbidearen parametro bat falta da.",
+  "ender.routing.path_invalid": "Bideak barra batekin hasi behar du.",
+  "ender.routing.pattern_invalid": "Bide-eredua ez da baliozkoa.",
+  "ender.routing.query_invalid": "URL kontsultak onartzen ez den balioa dauka.",
+  "ender.routing.query_too_deep": "URL kontsultak habia egiteko maila gehiegi ditu."
+}

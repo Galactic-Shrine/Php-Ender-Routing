@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">காணப்படவில்லை</text>
+  <text key="ender.routing.name_unknown">பெயர்ச்சியான வழி கிடைக்கவில்லை.</text>
+  <text key="ender.routing.attribute_invalid">ஒரு அறிவிக்கப்பட்ட வழி, அதன் வழி, பெயர், அல்லது HTTP வழிமுறைகள் இழந்துள்ளது.</text>
+  <text key="ender.routing.fragment_invalid">URL பிரிவு தவறானது.</text>
+  <text key="ender.routing.method_required">இந்த வழிமுறைக்கு ஒரு HTTP வழிமுறை தேவைப்படுகிறது.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">* விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதலாம்.</text>
+  <text key="ender.routing.parameter_duplicate">அதே வழிமுறையில் அதே வழிமுறையை பல முறை கூறுகிறது.</text>
+  <text key="ender.routing.parameter_missing">தேவையான வழிமுறையின் ஒரு அம்சம் இழந்துள்ளது.</text>
+  <text key="ender.routing.path_invalid">வழிமுறையை ஒரு ஸ்பெஷல் மூலம் தொடங்க வேண்டும்.</text>
+  <text key="ender.routing.pattern_invalid">வழிகாட்டுதல்கள் அநியாயமானவை.</text>
+  <text key="ender.routing.query_invalid">URL கேள்வி ஒரு ஆதரவு இல்லாத மதிப்பு உள்ளது.</text>
+  <text key="ender.routing.query_too_deep">URL கேள்வி நிறைய மின்னழுத்த நிலைகள் உள்ளன.</text>
+</translations>

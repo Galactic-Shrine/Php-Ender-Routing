@@ -1,0 +1,13 @@
+{
+  "ender.routing.not_found": "Pàirt",
+  "ender.routing.name_unknown": "Tha an ròid a tha thu fìor.",
+  "ender.routing.attribute_invalid": "Tha an ròte a tha an ròte, an ròte, an ròte, an ròte, an HTTP.",
+  "ender.routing.method_required": "Tha mi a dèanamh an HTTP Method.",
+  "ender.routing.name_invalid_or_duplicate": "The route name is invalid or is already in use. (rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth an rìth.",
+  "ender.routing.parameter_duplicate": "Tha sin dìreach lazy a tha sin dìreach lazy.",
+  "ender.routing.parameter_missing": "Tha e a dèanamh parameter.",
+  "ender.routing.path_invalid": "Tha an ròtin a tha an ròtin an ròtin.",
+  "ender.routing.pattern_invalid": "Dùn Dè an Trail is invalid.",
+  "ender.routing.query_invalid": "The URL query contain a 'sùdhaich unsupported value.",
+  "ender.routing.query_too_deep": "The URL query contain a 'tòir a 'tòir a 'tòir."
+}

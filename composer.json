@@ -11,11 +11,12 @@
   ],
   "require": {
     "php": "^8.4",
+    "galactic-shrine/translation-contracts": "^0.1",
     "ender/http-foundation": "^0.1"
   },
   "autoload": {
     "psr-4": {
-      "GalacticShrine\\Ender\\Routing\\": ""
+      "GalacticShrine\\Ender\\Routing\\": "src/"
     }
   }
 }

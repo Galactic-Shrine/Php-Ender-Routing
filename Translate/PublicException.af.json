@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "nie gevind",
+  "ender.routing.name_unknown": "Die genoemde pad is nie beskikbaar nie.",
+  "ender.routing.attribute_invalid": "'N aangekondig pad mis sy pad, naam, of HTTP-metode.",
+  "ender.routing.fragment_invalid": "Die URL-fragment is onvoldoende.",
+  "ender.routing.method_required": "Die route vereis ten minste 'n HTTP metode.",
+  "ender.routing.name_invalid_or_duplicate": "Die naam van die route is onvoldoende of reeds in gebruik.",
+  "ender.routing.parameter_duplicate": "Die pad verklaar dieselfde parameter meer as 'n keer.",
+  "ender.routing.parameter_missing": "'N vereiste routeparameter is gebly.",
+  "ender.routing.path_invalid": "Die pad moet met 'n slash begin.",
+  "ender.routing.pattern_invalid": "Die route is onbetaalbaar.",
+  "ender.routing.query_invalid": "Die URL-vraag bevat 'n nie ondersteunde waarde.",
+  "ender.routing.query_too_deep": "Die URL-vraag bevat te baie vlakke van nesting."
+}

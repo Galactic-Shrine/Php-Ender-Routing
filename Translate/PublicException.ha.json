@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Sunan",
+  "ender.routing.name_unknown": "The named route ne mai kyau.",
+  "ender.routing.attribute_invalid": "A wani wani lalata ya ce da wani lalata, wani nama, ko HTTP tsarin.",
+  "ender.routing.fragment_invalid": "The URL fragments ne mai kyau.",
+  "ender.routing.method_required": "Ruta za ka ba da wani HTTP tsarin.",
+  "ender.routing.name_invalid_or_duplicate": "Sa'an sa'an sa'an sa'an sa'an sa'an sa'an sa'an sa'an sa'an sa'an",
+  "ender.routing.parameter_duplicate": "Ruta ya ce sama parameter a kan da wani lokaci.",
+  "ender.routing.parameter_missing": "The tafiya parameters don kayan aiki.",
+  "ender.routing.path_invalid": "Ruta ya ce da ya ce tare da slash.",
+  "ender.routing.pattern_invalid": "Ruta m m m m m m m m m m m m.",
+  "ender.routing.query_invalid": "The URL query yana da wani mai kyau kayayyakin.",
+  "ender.routing.query_too_deep": "The URL query yana da mai yawa tashi da na'ura."
+}

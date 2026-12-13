@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Nav atrasts</text>
+  <text key="ender.routing.name_unknown">Nosauktais maršruts nav pieejams.</text>
+  <text key="ender.routing.attribute_invalid">Deklarētais maršruts trūkst sava ceļa, nosaukuma vai HTTP metodes.</text>
+  <text key="ender.routing.fragment_invalid">URL fragments nav derīgs.</text>
+  <text key="ender.routing.method_required">Maršrutam nepieciešama vismaz viena HTTP metode.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Maršruta nosaukums nav derīgs vai jau tiek lietots.</text>
+  <text key="ender.routing.parameter_duplicate">Maršruts deklarē vienu un to pašu parametru vairāk nekā vienu reizi.</text>
+  <text key="ender.routing.parameter_missing">Vajadzīgais maršruta parametrs ir iztrūkstošs.</text>
+  <text key="ender.routing.path_invalid">Maršruta ceļam jāsākas ar slīpsvītru.</text>
+  <text key="ender.routing.pattern_invalid">Maršruta modelis nav derīgs.</text>
+  <text key="ender.routing.query_invalid">URL vaicājums satur neatbalstītu vērtību.</text>
+  <text key="ender.routing.query_too_deep">URL vaicājums satur pārāk daudz līmeņu ligzdošanu.</text>
+</translations>

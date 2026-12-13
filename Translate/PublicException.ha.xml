@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Sunan</text>
+  <text key="ender.routing.name_unknown">The named route ne mai kyau.</text>
+  <text key="ender.routing.attribute_invalid">A wani wani lalata ya ce da wani lalata, wani nama, ko HTTP tsarin.</text>
+  <text key="ender.routing.fragment_invalid">The URL fragments ne mai kyau.</text>
+  <text key="ender.routing.method_required">Ruta za ka ba da wani HTTP tsarin.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an sa&#x27;an</text>
+  <text key="ender.routing.parameter_duplicate">Ruta ya ce sama parameter a kan da wani lokaci.</text>
+  <text key="ender.routing.parameter_missing">The tafiya parameters don kayan aiki.</text>
+  <text key="ender.routing.path_invalid">Ruta ya ce da ya ce tare da slash.</text>
+  <text key="ender.routing.pattern_invalid">Ruta m m m m m m m m m m m m.</text>
+  <text key="ender.routing.query_invalid">The URL query yana da wani mai kyau kayayyakin.</text>
+  <text key="ender.routing.query_too_deep">The URL query yana da mai yawa tashi da na&#x27;ura.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ғаризаларҙы</text>
+  <text key="ender.routing.name_unknown">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.routing.attribute_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.fragment_invalid">Цитата килтереү индексы менән сағыштырғанда (</text>
+  <text key="ender.routing.method_required">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.parameter_duplicate">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.parameter_missing">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.path_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.pattern_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы.</text>
+  <text key="ender.routing.query_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.routing.query_too_deep">Цитата килтереү индексы индексы менән сағыштырғанда (</text>
+</translations>

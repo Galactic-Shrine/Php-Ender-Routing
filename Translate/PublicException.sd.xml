@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">نه پڌرو</text>
+  <text key="ender.routing.name_unknown">اهو رستي نامو نه آهي.</text>
+  <text key="ender.routing.attribute_invalid">هڪ اعلان رستو سندس رستو، نام، يا HTTP طریقن جي غائب آهي.</text>
+  <text key="ender.routing.fragment_invalid">URL انڪار آهي.</text>
+  <text key="ender.routing.method_required">هن لاءِ هڪ HTTP نظام آهي.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">رستو نام نافذ آهي يا ان جي استعمال ۾ آهي.</text>
+  <text key="ender.routing.parameter_duplicate">رستو ھڪ ٻئي پارامتر کان وڌيڪ ھڪ بار اعلان ڪري ٿو.</text>
+  <text key="ender.routing.parameter_missing">ضرورت جي رستو پارامتر غائب آهي.</text>
+  <text key="ender.routing.path_invalid">سڌي واٽ هڪ سلاش سان شروع ڪرڻ جي ضرورت آهي.</text>
+  <text key="ender.routing.pattern_invalid">رستو معجزا ناممکن آهي.</text>
+  <text key="ender.routing.query_invalid">URL انڪار ۾ هڪ غير مدعوم قدر آهي.</text>
+  <text key="ender.routing.query_too_deep">URL انڪار ۾ ڪيتري سطحن ۾ شامل آهن.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">یافت نشد</text>
+  <text key="ender.routing.name_unknown">مسیر نامگذاری شده در دسترس نیست.</text>
+  <text key="ender.routing.attribute_invalid">یک مسیر اعلام شده راه، نام یا روش های HTTP خود را از دست می دهد.</text>
+  <text key="ender.routing.fragment_invalid">قطعه URL بی اعتبار است.</text>
+  <text key="ender.routing.method_required">این مسیر نیاز به حداقل یک روش HTTP دارد.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">نام مسیر بی اعتبار یا در حال حاضر در استفاده است.</text>
+  <text key="ender.routing.parameter_duplicate">مسیر همان پارامتر را بیش از یک بار اعلام می کند.</text>
+  <text key="ender.routing.parameter_missing">یک پارامتر مسیر مورد نیاز گم شده است.</text>
+  <text key="ender.routing.path_invalid">مسیر باید با یک برش شروع شود.</text>
+  <text key="ender.routing.pattern_invalid">الگوی مسیر بی اعتبار است.</text>
+  <text key="ender.routing.query_invalid">جستجوی URL حاوی یک ارزش پشتیبانی نشده است.</text>
+  <text key="ender.routing.query_too_deep">جستجوی URL حاوی سطوح زیادی از لانه سازی است.</text>
+</translations>

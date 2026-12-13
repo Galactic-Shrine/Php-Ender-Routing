@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Не пронајдени",
+  "ender.routing.name_unknown": "Името на патот не е достапно.",
+  "ender.routing.attribute_invalid": "Деклариран пат недостасува свој пат, име, или HTTP методи.",
+  "ender.routing.fragment_invalid": "Фрагментот на URL е невалиден.",
+  "ender.routing.method_required": "На патот е потребен најмалку еден HTTP метод.",
+  "ender.routing.name_invalid_or_duplicate": "Името на патот е невалидно или веќе е во употреба.",
+  "ender.routing.parameter_duplicate": "Патот декларира истиот параметар повеќе од еднаш.",
+  "ender.routing.parameter_missing": "Потребен параметар на патот недостасува.",
+  "ender.routing.path_invalid": "Патот треба да почне со патување.",
+  "ender.routing.pattern_invalid": "Патникот на патеката е невалиден.",
+  "ender.routing.query_invalid": "URL анкетата содржи неподдржана вредност.",
+  "ender.routing.query_too_deep": "URL прашањето содржи премногу нивоа на негирање."
+}

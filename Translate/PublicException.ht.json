@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "pa jwenn",
+  "ender.routing.name_unknown": "Route ki te di pa disponib.",
+  "ender.routing.attribute_invalid": "Yon rote deklare se pa yon rote, nom, oswa metòd HTTP.",
+  "ender.routing.fragment_invalid": "Fragman URL se inalye.",
+  "ender.routing.method_required": "Route bezwen yon metòd HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Nòm la nan rò an se invalid oswa deja nan itilize.",
+  "ender.routing.parameter_duplicate": "Route deklare menm paramèt plis pase yon fwa.",
+  "ender.routing.parameter_missing": "Yon paramèt nan ròte bezwen se eksiste.",
+  "ender.routing.path_invalid": "Route a dwe kòmanse ak yon slash.",
+  "ender.routing.pattern_invalid": "Route patnè se inilè.",
+  "ender.routing.query_invalid": "URL se yon valè non-supported.",
+  "ender.routing.query_too_deep": "URL la se gen plis nan nivo yo nan nesting."
+}

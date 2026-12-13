@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.routing.not_found">Ёфт нашуд</text>
+  <text key="ender.routing.name_unknown">Масир бо ин ном дастрас нест.</text>
+  <text key="ender.routing.fragment_invalid">Пораи URL нодуруст аст.</text>
+  <text key="ender.routing.method_required">Барои масир ҳадди ақал як усули HTTP лозим аст.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Номи масир нодуруст аст ё аллакай истифода мешавад.</text>
+  <text key="ender.routing.parameter_duplicate">Дар масир як параметр чанд маротиба эълон шудааст.</text>
+  <text key="ender.routing.parameter_missing">Яке аз параметрҳои ҳатмии масир мавҷуд нест.</text>
+  <text key="ender.routing.path_invalid">Роҳи масир бояд бо аломати «/» оғоз шавад.</text>
+  <text key="ender.routing.pattern_invalid">Қолаби масир нодуруст аст.</text>
+  <text key="ender.routing.query_invalid">Дархости URL дорои қимате мебошад, ки дастгирӣ намешавад.</text>
+  <text key="ender.routing.query_too_deep">Дархости URL дорои сатҳҳои аз ҳад зиёди лонагузорист.</text>
+</translations>

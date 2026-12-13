@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">U‘zadi</text>
+  <text key="ender.routing.name_unknown">U‘ziyni rütmi yetimdir.</text>
+  <text key="ender.routing.attribute_invalid">U&#x27;zayni, ismi, ya HTTP metodlar bo‘zayni.</text>
+  <text key="ender.routing.fragment_invalid">URL fragmenti bilan valib.</text>
+  <text key="ender.routing.method_required">Bu yolda minimum 1 HTTP metodni vaqlar.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Ruta nimni va va va va va va va va va va.</text>
+  <text key="ender.routing.parameter_duplicate">Ruta&#x27;da aynı parametr o‘yadi o‘yadi.</text>
+  <text key="ender.routing.parameter_missing">Bir rota parametrizmi kaybdi.</text>
+  <text key="ender.routing.path_invalid">Ruta qaytarga qaytarga qaytarga qaytarga qaytarga qaytarga qaytarga.</text>
+  <text key="ender.routing.pattern_invalid">Ruta bilan bilan bilan valib.</text>
+  <text key="ender.routing.query_invalid">URL query‘ni o‘yadi o‘yadi o‘yadi o‘yadi.</text>
+  <text key="ender.routing.query_too_deep">URL query‘ni bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+</translations>

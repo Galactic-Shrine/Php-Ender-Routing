@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Не пронајдени</text>
+  <text key="ender.routing.name_unknown">Името на патот не е достапно.</text>
+  <text key="ender.routing.attribute_invalid">Деклариран пат недостасува свој пат, име, или HTTP методи.</text>
+  <text key="ender.routing.fragment_invalid">Фрагментот на URL е невалиден.</text>
+  <text key="ender.routing.method_required">На патот е потребен најмалку еден HTTP метод.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Името на патот е невалидно или веќе е во употреба.</text>
+  <text key="ender.routing.parameter_duplicate">Патот декларира истиот параметар повеќе од еднаш.</text>
+  <text key="ender.routing.parameter_missing">Потребен параметар на патот недостасува.</text>
+  <text key="ender.routing.path_invalid">Патот треба да почне со патување.</text>
+  <text key="ender.routing.pattern_invalid">Патникот на патеката е невалиден.</text>
+  <text key="ender.routing.query_invalid">URL анкетата содржи неподдржана вредност.</text>
+  <text key="ender.routing.query_too_deep">URL прашањето содржи премногу нивоа на негирање.</text>
+</translations>

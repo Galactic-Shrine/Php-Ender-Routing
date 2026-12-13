@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="yo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>Ti o ba</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>Ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>A ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>Awọn URL fọto ti wa ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>Iṣakoso ti o ti wa ni ọkan ninu awọn ọja HTTP.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>Iṣakoso iṣakoso ni iṣakoso tabi ti wa ni iṣakoso.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>Iṣakoso ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja ti o wa ni ibamu awọn ọja.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>A ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>Lẹhin ti o ti wa ni ibamu pẹlu a slash.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>Iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso ti awọn iṣakoso.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>Iṣakoso URL ni a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>Awọn URL iroyin ti wa ni a ti wa ni a ti wa ni a ti wa ni a ti wa.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

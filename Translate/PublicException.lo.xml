@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">ບໍ່ມີ</text>
+  <text key="ender.routing.name_unknown">ລະຫັດການຝຶກອົບຮົມແມ່ນບໍ່ມີ.</text>
+  <text key="ender.routing.attribute_invalid">ວິທີການ HTTP ແມ່ນບໍ່ມີວິທີການ HTTP, ແລະວິທີການ HTTP.</text>
+  <text key="ender.routing.fragment_invalid">URL Fragment ແມ່ນບໍ່ຈໍາເປັນ.</text>
+  <text key="ender.routing.method_required">ວິທີການ HTTP ແມ່ນບໍ່ຈໍາເປັນ.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">ລະຫັດການຝຶກອົບຮົມແມ່ນ invalid ຫຼືໄດ້ຖືກນໍາໃຊ້.</text>
+  <text key="ender.routing.parameter_duplicate">Route declares the same parameter ຫຼາຍກ່ວາຫນຶ່ງ.</text>
+  <text key="ender.routing.parameter_missing">ການຄາດຄະເນດິນຟ້າອາກາດທີ່ຕ້ອງການແມ່ນບໍ່ມີ.</text>
+  <text key="ender.routing.path_invalid">ການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມການຝຶກອົບຮົມ</text>
+  <text key="ender.routing.pattern_invalid">ລະຫັດການຝຶກອົບຮົມແມ່ນ invalid.</text>
+  <text key="ender.routing.query_invalid">ການຄົ້ນຄວ້າ URL ມີການຄົ້ນຄວ້າທີ່ບໍ່ໄດ້ຮັບການຄົ້ນຄວ້າ.</text>
+  <text key="ender.routing.query_too_deep">ການທົດສອບ URL ແມ່ນມີອຸປະກອນຫຼາຍກ່ວາການ netting.</text>
+</translations>

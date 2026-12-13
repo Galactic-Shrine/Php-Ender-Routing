@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ukubonisa</text>
+  <text key="ender.routing.name_unknown">Iindlela ezininzi ayikwazi.</text>
+  <text key="ender.routing.attribute_invalid">I-Road ye-Deklared kufuneka i-Road, i-Name, okanye i-HTTP iindlela.</text>
+  <text key="ender.routing.fragment_invalid">I-URL ye-fragment ye-URL ye-URL ye-URL ye-URL ye-URL ye-URL ye-URL ye-URL.</text>
+  <text key="ender.routing.method_required">I-route kufuneka iinkqubo ye-HTTP kuphela.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Umthamo ye-route ayisetyenziswa okanye ayisetyenziswa.</text>
+  <text key="ender.routing.parameter_duplicate">I-route ukunika i-parameter yayo ngexesha.</text>
+  <text key="ender.routing.parameter_missing">I-parameter ye-route ye-course ye-course ye-course ye-course ye-course ye-course ye-course ye-course ye-course.</text>
+  <text key="ender.routing.path_invalid">Ukuqeqesha kufuneka kuqala nge-slash.</text>
+  <text key="ender.routing.pattern_invalid">I-Road pattern is isikhwama.</text>
+  <text key="ender.routing.query_invalid">I-URL inkcazelo inikeza iinkcukacha ezininzi.</text>
+  <text key="ender.routing.query_too_deep">I-URL inkcazelo inikeza iingcazelo ezininzi.</text>
+</translations>

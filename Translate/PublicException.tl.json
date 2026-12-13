@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Hindi Nasumpungan",
+  "ender.routing.name_unknown": "Walang makuhang pangalan sa ruta.",
+  "ender.routing.attribute_invalid": "Ang isang ipinahayag na ruta ay nawawala sa landas, pangalan, o pamamaraan ng HTTP nito.",
+  "ender.routing.fragment_invalid": "Walang bisa ang piraso ng URL.",
+  "ender.routing.method_required": "Ang ruta ay nangangailangan ng hindi bababa sa isang paraang HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Walang bisa o ginagamit na ang pangalan ng ruta.",
+  "ender.routing.parameter_duplicate": "Ang ruta ay nagpapahayag ng parehong parametro nang hindi lamang minsan.",
+  "ender.routing.parameter_missing": "Nawawala ang kinakailangang ruta para sa parameter.",
+  "ender.routing.path_invalid": "Ang ruta ay dapat magsimula sa pamamagitan ng pagyurak.",
+  "ender.routing.pattern_invalid": "Walang bisa ang direksiyon ng ruta.",
+  "ender.routing.query_invalid": "Ang URL query ay naglalaman ng hindi suportadong halaga.",
+  "ender.routing.query_too_deep": "Ang URL query ay naglalaman ng napakaraming antas ng pangingitlog."
+}

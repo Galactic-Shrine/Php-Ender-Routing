@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Не е открито</text>
+  <text key="ender.routing.name_unknown">Назованият маршрут е недостъпен.</text>
+  <text key="ender.routing.attribute_invalid">Обявеният маршрут липсва пътя, името или методите на HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Парчето URL е невалидно.</text>
+  <text key="ender.routing.method_required">Маршрутът изисква поне един метод на HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Името на маршрута е невалидно или вече се използва.</text>
+  <text key="ender.routing.parameter_duplicate">Маршрутът декларира същия параметър повече от веднъж.</text>
+  <text key="ender.routing.parameter_missing">Липсва необходим параметър на маршрута.</text>
+  <text key="ender.routing.path_invalid">Пътят трябва да започне с наклон.</text>
+  <text key="ender.routing.pattern_invalid">Маршрутът е невалиден.</text>
+  <text key="ender.routing.query_invalid">Запитването за URL съдържа неподдържана стойност.</text>
+  <text key="ender.routing.query_too_deep">Запитването за URL съдържа твърде много нива на гнездене.</text>
+</translations>

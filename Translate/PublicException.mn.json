@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Хамгийн сүүлийн үеийн",
+  "ender.routing.name_unknown": "Эдгээр маршрут байдаггүй.",
+  "ender.routing.attribute_invalid": "Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар",
+  "ender.routing.fragment_invalid": "URL фрагмент нь ямар ч байдаг.",
+  "ender.routing.method_required": "Энэ маршрут нь нэг HTTP методоор хэрэгтэй.",
+  "ender.routing.name_invalid_or_duplicate": "Дараа нь маршрут нэр Нэгдсэн байна, эсвэл одоо ашиглаж байна.",
+  "ender.routing.parameter_duplicate": "Дараа нь нэг удаа нэг параметр гэж нэрлэдэг.",
+  "ender.routing.parameter_missing": "Загвартой маршрут параметр нь харуулж байна.",
+  "ender.routing.path_invalid": "Дараа нь маршрут нь слэш нь эхлэх ёстой.",
+  "ender.routing.pattern_invalid": "Дараа нь маршрут шагналт негсан байна.",
+  "ender.routing.query_invalid": "URL анхаарал нь дэмжлэггүй үнэтэй байдаг.",
+  "ender.routing.query_too_deep": "УРЛ анхаарал нь маш их түвшин нэхмэлтэй байдаг."
+}

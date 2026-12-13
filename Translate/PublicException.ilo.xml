@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ket ti</text>
+  <text key="ender.routing.name_unknown">Ti laluan ket isu ket addaan iti disponen.</text>
+  <text key="ender.routing.attribute_invalid">Agbiruk iti laluan a mangabak iti laluan, iti pangalan, wenno iti HTTP nga metodi.</text>
+  <text key="ender.routing.fragment_invalid">Agbiruk iti URL.</text>
+  <text key="ender.routing.method_required">Ti laluan ket maysa a HTTP meto.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Ti laluan ket maysa a nagan ket maysa a nagan ket maysa a nagan.</text>
+  <text key="ender.routing.parameter_duplicate">Ti laluan ket maysa a parameter a maipapanan iti maysa a parameter.</text>
+  <text key="ender.routing.parameter_missing">Ti maysa a parameter ti laluan ket mangabakna.</text>
+  <text key="ender.routing.path_invalid">Ti laluan ket nagturo iti slash.</text>
+  <text key="ender.routing.pattern_invalid">Agbiruk iti laluan iti invalidity.</text>
+  <text key="ender.routing.query_invalid">Ti url ket maysa a nilai ket addaan iti supported value.</text>
+  <text key="ender.routing.query_too_deep">Ti url nga inaramid ket ti inaramid iti daga.</text>
+</translations>

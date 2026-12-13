@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ne" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>न खोजे</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>यसलाई नामित मार्ग उपलब्ध छैन ।</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>खुल्ला डाटा प्रत्यक्ष, व्यक्तिगत र स्थान विशेष (जीआइएस) को हुन सक्दछ ।</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>URL फ्रेम अनिल छ ।</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>यसका लागि कम से कम एक एचटीटीपी प्रक्रिया आवश्यक छ ।</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>यसका नाम अयोग्य र अब उपलब्ध छ ।</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>यो क्रम मार्चमा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिनको तुलनामा एक दिन</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>यसका लागि आवश्यक मार्ग निर्धारित छ ।</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>यात्राको सुरुवाती चक्रमा छ ।</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>सधै गम्भीर र अभाव छ ।</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>URL प्रश्नको एक असुरक्षित मूल्य हो ।</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>URL प्रश्नको मात्र अति मात्रामा नष्ट हो ।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

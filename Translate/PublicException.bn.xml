@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">পাওয়া যায়নি</text>
+  <text key="ender.routing.name_unknown">নামের কোন রাস্তা পাওয়া যাচ্ছে না ।</text>
+  <text key="ender.routing.attribute_invalid">একটি ঘোষণাকৃত রুট, তার পাথ, নাম বা HTTPP পদ্ধতি খুঁজে পাওয়া যাচ্ছে না।</text>
+  <text key="ender.routing.fragment_invalid">URL&#x27;টি বৈধ নয়।</text>
+  <text key="ender.routing.method_required">রুট অন্তত একটি HTTP পদ্ধতি প্রয়োজন।</text>
+  <text key="ender.routing.name_invalid_or_duplicate">রুটের নাম বৈধ নয় অথবা ইতিমধ্যেই ব্যবহৃত হয়েছে।</text>
+  <text key="ender.routing.parameter_duplicate">রুট একই পরামিতির কথা একবারের বেশি ঘোষণা করে।</text>
+  <text key="ender.routing.parameter_missing">একটি আবশ্যক রুট প্যারামিটার অনুপস্থিত।</text>
+  <text key="ender.routing.path_invalid">পাথের প্রারম্ভে &#x27;/&#x27; (স্ল্যাশ চিহ্ন) থাকা আবশ্যক।</text>
+  <text key="ender.routing.pattern_invalid">রুট বিন্যাস বৈধ নয় ।</text>
+  <text key="ender.routing.query_invalid">অনুসন্ধানের জন্য উল্লিখিত URL&#x27;র মধ্যে বৈধ নয়।</text>
+  <text key="ender.routing.query_too_deep">অনুসন্ধানের জন্য উল্লিখিত URI-র সংখ্যা ধারণকারী দলের মধ্যে উপস্থিত রয়েছে।</text>
+</translations>

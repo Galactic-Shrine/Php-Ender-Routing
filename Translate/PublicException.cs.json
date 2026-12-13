@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Nenalezeno",
+  "ender.routing.name_unknown": "Pojmenovaná trasa je nedostupná.",
+  "ender.routing.attribute_invalid": "Deklarovaná trasa postrádá cestu, jméno nebo HTTP metody.",
+  "ender.routing.fragment_invalid": "Úlomek URL je neplatný.",
+  "ender.routing.method_required": "Trasa vyžaduje nejméně jednu HTTP metodu.",
+  "ender.routing.name_invalid_or_duplicate": "Název trasy je neplatný nebo se již používá.",
+  "ender.routing.parameter_duplicate": "Trasa vykazuje stejný parametr více než jednou.",
+  "ender.routing.parameter_missing": "Chybí požadovaný parametr trasy.",
+  "ender.routing.path_invalid": "Trasa musí začít lomítkem.",
+  "ender.routing.pattern_invalid": "Trasa je neplatná.",
+  "ender.routing.query_invalid": "URL dotaz obsahuje nepodporovanou hodnotu.",
+  "ender.routing.query_too_deep": "URL dotaz obsahuje příliš mnoho úrovní hnízdění."
+}

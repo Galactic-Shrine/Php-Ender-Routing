@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Negăsit</text>
+  <text key="ender.routing.name_unknown">Traseul numit nu este disponibil.</text>
+  <text key="ender.routing.attribute_invalid">O rută declarată lipsește calea, numele sau metodele HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Fragmentul URL este invalid.</text>
+  <text key="ender.routing.method_required">Traseul necesită cel puțin o metodă HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Denumirea rutei nu este valabilă sau este deja utilizată.</text>
+  <text key="ender.routing.parameter_duplicate">Traseul declară același parametru de mai multe ori.</text>
+  <text key="ender.routing.parameter_missing">Lipseşte un parametru de rută necesar.</text>
+  <text key="ender.routing.path_invalid">Traseul trebuie să înceapă cu o tăietură.</text>
+  <text key="ender.routing.pattern_invalid">Traseul este invalid.</text>
+  <text key="ender.routing.query_invalid">Interogatoriul URL conține o valoare nesuportată.</text>
+  <text key="ender.routing.query_too_deep">Interogarea URL conține prea multe niveluri de cuibărit.</text>
+</translations>

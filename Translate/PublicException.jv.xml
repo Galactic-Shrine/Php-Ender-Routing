@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ing nggunakake</text>
+  <text key="ender.routing.name_unknown">Rute sing disebut ora tidak tersedia.</text>
+  <text key="ender.routing.attribute_invalid">Rute dikatakake munggah rute, nama, utawa metode HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Fragment URL ora ora ora ora ora ora ora ora ora.</text>
+  <text key="ender.routing.method_required">Rute kudu paling kurang satu metode HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Nama laluan iki ora ora ora ora ora ora ora ora ora ora.</text>
+  <text key="ender.routing.parameter_duplicate">Rute ngandika parameter sing sama luwih saka sekali.</text>
+  <text key="ender.routing.parameter_missing">Parameter rute sing munggah.</text>
+  <text key="ender.routing.path_invalid">Laluan perlu dimulai kanthi slash.</text>
+  <text key="ender.routing.pattern_invalid">Model laluan iku tidak sah.</text>
+  <text key="ender.routing.query_invalid">URL query ngandung nilai yang tidak disokong.</text>
+  <text key="ender.routing.query_too_deep">URL query ngandung terlalu banyak tingkat nyetir.</text>
+</translations>

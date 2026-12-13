@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Page introuvable</text>
+  <text key="ender.routing.name_unknown">La route nommée est indisponible.</text>
+  <text key="ender.routing.attribute_invalid">Il manque un chemin, un nom ou des méthodes HTTP à une route déclarée.</text>
+  <text key="ender.routing.fragment_invalid">Le fragment de l’URL est invalide.</text>
+  <text key="ender.routing.method_required">La route nécessite au moins une méthode HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Le nom de la route est invalide ou déjà utilisé.</text>
+  <text key="ender.routing.parameter_duplicate">La route déclare plusieurs fois le même paramètre.</text>
+  <text key="ender.routing.parameter_missing">Un paramètre requis de la route est manquant.</text>
+  <text key="ender.routing.path_invalid">Le chemin de la route doit commencer par une barre oblique.</text>
+  <text key="ender.routing.pattern_invalid">Le motif de la route est invalide.</text>
+  <text key="ender.routing.query_invalid">La requête de l’URL contient une valeur non prise en charge.</text>
+  <text key="ender.routing.query_too_deep">La requête de l’URL contient trop de niveaux d’imbrication.</text>
+</translations>

@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "ਪਸੰਦ",
+  "ender.routing.name_unknown": "ਨਵੀਨਤਾ ਦਾ ਨਵੀਨਤਾ ਨਹੀ ਹੈ.",
+  "ender.routing.attribute_invalid": "ਇੱਕ ਪੋਸਟ ਕੀਤਾ ਰੋਡ ਇਸ ਦੇ ਰੋਡ, ਨਾਮ, ਜ HTTP ਮਜ਼ਬੂਤ ਨੂੰ ਨਹੀ ਹੈ.",
+  "ender.routing.fragment_invalid": "URL ਫੈਕਟਰੀ ਨਹੀ ਹੈ.",
+  "ender.routing.method_required": "ਲੰਬਾਈ ਦੇ ਤੌਰ ਤੇ, ਇੱਕ HTTP ਮਦਦ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.routing.name_invalid_or_duplicate": "ਲੰਬਾਈ ਦਾ ਨਾਮ ਨਹੀ ਹੈ ਜ ਇਸ ਲਈ ਵਰਤਿਆ ਗਿਆ ਹੈ.",
+  "ender.routing.parameter_duplicate": "ਲੰਬਾਈ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਵਾਰ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਮਿਆਦ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਮਿਆਦ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਮਿਆਦ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਮਿਆਦ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਮਿਆਦ ਦੇ ਤੌਰ ਤੇ ਇੱਕ ਮਿਆਦ ਦੇ ਤੌਰ ਤੇ.",
+  "ender.routing.parameter_missing": "ਲੰਬਾਈ ਦੀ ਲੋੜ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ.",
+  "ender.routing.path_invalid": "ਲੰਬਾਈ ਦੀ ਲੰਬਾਈ ਇੱਕ slash ਨਾਲ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਹੈ.",
+  "ender.routing.pattern_invalid": "ਟੈਟੂ ਮਾਡਲ ਨਹੀ ਹੈ.",
+  "ender.routing.query_invalid": "URL ਫੀਚਰ ਨੂੰ ਇੱਕ ਪ੍ਰਬੰਧਿਤ ਕੀਮਤ ਸ਼ਾਮਲ ਹੈ.",
+  "ender.routing.query_too_deep": "URL ਫੀਚਰ ਵਿਚ ਬਹੁਤ ਸਾਰੇ ਨੈੱਟਵਰਕ ਦੇ ਨੈੱਟਵਰਕ ਦੇ ਨੈੱਟਵਰਕ ਦੇ ਨੈੱਟਵਰਕ ਹੈ."
+}

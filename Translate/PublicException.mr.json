@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "पाहिले नाही",
+  "ender.routing.name_unknown": "याचे नाव उपलब्ध नाही.",
+  "ender.routing.attribute_invalid": "एक घोषित मार्ग त्याचे मार्ग, नाव, किंवा HTTP पद्धत कमी आहे.",
+  "ender.routing.fragment_invalid": "URL फ्रेममेंट अयोग्य आहे.",
+  "ender.routing.method_required": "यासाठी एक HTTP पद्धती आवश्यक आहे.",
+  "ender.routing.name_invalid_or_duplicate": "याचे नाव अयोग्य आहे किंवा आता वापरले जात आहे.",
+  "ender.routing.parameter_duplicate": "रस्त्याने एकही पैरामीटर एकच वेळा अधिक घोषित केले आहे.",
+  "ender.routing.parameter_missing": "यासाठी आवश्यक मार्ग पैरामीटर कमी आहे.",
+  "ender.routing.path_invalid": "मार्ग एक स्लाश करून सुरुवात करावा लागेल.",
+  "ender.routing.pattern_invalid": "रस्त्याचा मार्ग अयोग्य आहे.",
+  "ender.routing.query_invalid": "यूआरएल प्रश्नावलीमध्ये अज्ञात मूल्य आहे.",
+  "ender.routing.query_too_deep": "यूआरएल प्रश्नावलीत अतिशय बहुतेक नॅस्टिंग स्तर असतात."
+}

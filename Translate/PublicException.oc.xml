@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">pas trobat</text>
+  <text key="ender.routing.name_unknown">La ruta qu&#x27;ei pas disponible.</text>
+  <text key="ender.routing.attribute_invalid">Una rota declarada es mancada de sa rota, nom, o mètodes HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Lo fragment de l&#x27;URL es inexistent.</text>
+  <text key="ender.routing.method_required">La rota requere pas qu&#x27;un mètode HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Lo nom de la rota es invalid o ja en usatge.</text>
+  <text key="ender.routing.parameter_duplicate">La rota declarèt lo mateix paramètre mai d&#x27;una vez.</text>
+  <text key="ender.routing.parameter_missing">Un paramètre de rota qu&#x27;es mancat.</text>
+  <text key="ender.routing.path_invalid">Lo trajecte deu començar amb un ròtle.</text>
+  <text key="ender.routing.pattern_invalid">Lo modèl de rota es inexistent.</text>
+  <text key="ender.routing.query_invalid">La question d&#x27;URL contenguèt un valor non suportat.</text>
+  <text key="ender.routing.query_too_deep">La question d&#x27;URL contiene massa nivèl de nesting.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">No ynfûn</text>
+  <text key="ender.routing.name_unknown">De route is no oanbod.</text>
+  <text key="ender.routing.attribute_invalid">In deklared route is fûn syn route, namme, of HTTP-methoden.</text>
+  <text key="ender.routing.fragment_invalid">De URL-fragment is ynleefd.</text>
+  <text key="ender.routing.method_required">De rute krekt minstens ien HTTP-methode.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">De route namme is ynleefd of al yn gebruik.</text>
+  <text key="ender.routing.parameter_duplicate">De rute deklarearret de samme parameter mear as ien kear.</text>
+  <text key="ender.routing.parameter_missing">De ferkeap fan &#x27;e ferkeap fan &#x27;e ferkeap is fûn.</text>
+  <text key="ender.routing.path_invalid">De route moat begjinne mei in slash.</text>
+  <text key="ender.routing.pattern_invalid">De route patroon is ynleefd.</text>
+  <text key="ender.routing.query_invalid">De URL-rekening hat in oanbiede waarde.</text>
+  <text key="ender.routing.query_too_deep">De URL ûndersyk bevat te veel niveaus fan nesting.</text>
+</translations>

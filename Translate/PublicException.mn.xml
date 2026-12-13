@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Хамгийн сүүлийн үеийн</text>
+  <text key="ender.routing.name_unknown">Эдгээр маршрут байдаггүй.</text>
+  <text key="ender.routing.attribute_invalid">Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар Дөрөвдүгээр сар</text>
+  <text key="ender.routing.fragment_invalid">URL фрагмент нь ямар ч байдаг.</text>
+  <text key="ender.routing.method_required">Энэ маршрут нь нэг HTTP методоор хэрэгтэй.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Дараа нь маршрут нэр Нэгдсэн байна, эсвэл одоо ашиглаж байна.</text>
+  <text key="ender.routing.parameter_duplicate">Дараа нь нэг удаа нэг параметр гэж нэрлэдэг.</text>
+  <text key="ender.routing.parameter_missing">Загвартой маршрут параметр нь харуулж байна.</text>
+  <text key="ender.routing.path_invalid">Дараа нь маршрут нь слэш нь эхлэх ёстой.</text>
+  <text key="ender.routing.pattern_invalid">Дараа нь маршрут шагналт негсан байна.</text>
+  <text key="ender.routing.query_invalid">URL анхаарал нь дэмжлэггүй үнэтэй байдаг.</text>
+  <text key="ender.routing.query_too_deep">УРЛ анхаарал нь маш их түвшин нэхмэлтэй байдаг.</text>
+</translations>

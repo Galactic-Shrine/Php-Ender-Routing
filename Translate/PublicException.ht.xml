@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">pa jwenn</text>
+  <text key="ender.routing.name_unknown">Route ki te di pa disponib.</text>
+  <text key="ender.routing.attribute_invalid">Yon rote deklare se pa yon rote, nom, oswa metòd HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Fragman URL se inalye.</text>
+  <text key="ender.routing.method_required">Route bezwen yon metòd HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Nòm la nan rò an se invalid oswa deja nan itilize.</text>
+  <text key="ender.routing.parameter_duplicate">Route deklare menm paramèt plis pase yon fwa.</text>
+  <text key="ender.routing.parameter_missing">Yon paramèt nan ròte bezwen se eksiste.</text>
+  <text key="ender.routing.path_invalid">Route a dwe kòmanse ak yon slash.</text>
+  <text key="ender.routing.pattern_invalid">Route patnè se inilè.</text>
+  <text key="ender.routing.query_invalid">URL se yon valè non-supported.</text>
+  <text key="ender.routing.query_too_deep">URL la se gen plis nan nivo yo nan nesting.</text>
+</translations>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ml" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>കണ്ടെത്താനില്ല</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>എന്നാൽ പേരിലുള്ള വഴി ലഭ്യമല്ല.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>ഒരു വാഗ്ദാനം വഴി, പേരു, അല്ലെങ്കിൽ HTTP മാതൃകകൾ നഷ്ടപ്പെടുന്നു.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>URL ന്റെ ഭാഗം അസാധാരണമാണ്.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>ഒരു HTTP വഴി ഒരു HTTP വഴി വേണം.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>ഡ്രൈവറേഷൻ നമ്പർ ഇപ്പോൾ ഉപയോഗിക്കുന്ന അല്ലെങ്കിൽ അവിശ്വസനീയമാണ്.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>ഒരു തവണയും ഒരേ പാർഡർ ഒരു തവണയും കാണുന്നു.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>ആവശ്യമായ റോഡിലെ ഒരു പാർഡർ നഷ്ടപ്പെടുന്നു.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>റോഡുകൾ ഒരു ദ്വീപില് തുടങ്ങണം.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>റോഡിലെ റോഡുകൾ അവിശ്വസനീയമാണ്.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>URL ചോദ്യം ഒരു സഹായമില്ലാത്ത വില ഉണ്ട്.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>URL ചോദ്യം വളരെ കുറവാണ്.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

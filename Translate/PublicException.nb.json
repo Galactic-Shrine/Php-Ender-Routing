@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ikke funnet",
+  "ender.routing.name_unknown": "Den navngitte ruten er ikke tilgjengelig.",
+  "ender.routing.attribute_invalid": "En deklarert rute mangler sin bane, navn eller HTTP-metoder.",
+  "ender.routing.fragment_invalid": "URL-fragmentet er ugyldig.",
+  "ender.routing.method_required": "Ruten krever minst én HTTP-metode.",
+  "ender.routing.name_invalid_or_duplicate": "Rutenavnet er ugyldig eller allerede i bruk.",
+  "ender.routing.parameter_duplicate": "Ruten erklærer samme parameter mer enn én gang.",
+  "ender.routing.parameter_missing": "En nødvendig ruteparameter mangler.",
+  "ender.routing.path_invalid": "Rutestien må begynne med en skråstrek.",
+  "ender.routing.pattern_invalid": "Rutemønsteret er ugyldig.",
+  "ender.routing.query_invalid": "Spørringen om URL inneholder en verdi som ikke støttes.",
+  "ender.routing.query_too_deep": "URL-spørselen inneholder for mange nivåer av reiring."
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">לא נמצאו</text>
+  <text key="ender.routing.name_unknown">הדרך נקראת אינה זמינה.</text>
+  <text key="ender.routing.attribute_invalid">נתיב מוכר חסר את דרכו, שם או שיטות HTTP.</text>
+  <text key="ender.routing.fragment_invalid">קטע ה-URL הוא בלתי חוקי.</text>
+  <text key="ender.routing.method_required">המסלול דורש לפחות שיטת HTTP אחת.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">שם המסלול הוא לא חוקי או כבר בשימוש.</text>
+  <text key="ender.routing.parameter_duplicate">הדרך מכריזה על אותו פרמטר יותר מפעם אחת.</text>
+  <text key="ender.routing.parameter_missing">פרמטר נתיב הכרחי חסר.</text>
+  <text key="ender.routing.path_invalid">הנתיב חייב להתחיל עם slash.</text>
+  <text key="ender.routing.pattern_invalid">דפוס המסלול הוא לא חוקי.</text>
+  <text key="ender.routing.query_invalid">שאילתת ה-URL מכילה ערך לא נתמך.</text>
+  <text key="ender.routing.query_too_deep">שאילתת כתובת האתר מכילה יותר מדי רמות של קינון.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Δε βρέθηκε</text>
+  <text key="ender.routing.name_unknown">Η διαδρομή δεν είναι διαθέσιμη.</text>
+  <text key="ender.routing.attribute_invalid">Μια δηλωμένη διαδρομή λείπει η διαδρομή, το όνομα ή οι μέθοδοι HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Το θραύσμα URL δεν είναι έγκυρο.</text>
+  <text key="ender.routing.method_required">Η διαδρομή απαιτεί τουλάχιστον μία μέθοδο HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Το όνομα της διαδρομής δεν είναι έγκυρο ή χρησιμοποιείται ήδη.</text>
+  <text key="ender.routing.parameter_duplicate">Η διαδρομή δηλώνει την ίδια παράμετρο περισσότερες από μία φορές.</text>
+  <text key="ender.routing.parameter_missing">Λείπει μια απαιτούμενη παράμετρος διαδρομής.</text>
+  <text key="ender.routing.path_invalid">Η διαδρομή πρέπει να ξεκινήσει με μια σχισμή.</text>
+  <text key="ender.routing.pattern_invalid">Το μοτίβο διαδρομής είναι άκυρο.</text>
+  <text key="ender.routing.query_invalid">Το ερώτημα URL περιέχει μια μη υποστηριζόμενη τιμή.</text>
+  <text key="ender.routing.query_too_deep">Το ερώτημα URL περιέχει πάρα πολλά επίπεδα φωλιάσματος.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">نه کشف</text>
+  <text key="ender.routing.name_unknown">د نامو د روټ غیرفعال دی.</text>
+  <text key="ender.routing.attribute_invalid">د اعلان شوي روټ د خپل روټ، نام، یا HTTP روشونه غیبت کوي.</text>
+  <text key="ender.routing.fragment_invalid">د URL پارګرام غیر فعال دی.</text>
+  <text key="ender.routing.method_required">د روټ لپاره د HTTP روش د کمې یو اړتیا لري.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">د راټ نام نلري او یا په حال کې کارول کیږي.</text>
+  <text key="ender.routing.parameter_duplicate">د روټ د هم پارامترونو څخه ډیر بار اعلان کوي.</text>
+  <text key="ender.routing.parameter_missing">د اړتيا روټ پارامتر غائب دي.</text>
+  <text key="ender.routing.path_invalid">د راټیټ باید د سلاش سره شروع کړي.</text>
+  <text key="ender.routing.pattern_invalid">د روټ نمونې غیرفعال دي.</text>
+  <text key="ender.routing.query_invalid">د URL سافټویر د غیر مدعوم ارزښت شامل دي.</text>
+  <text key="ender.routing.query_too_deep">د URL پوښتنه د نږدې سطحونو شامل دي.</text>
+</translations>

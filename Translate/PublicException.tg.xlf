@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found">
+        <source>ender.routing.not_found</source>
+        <target>Ёфт нашуд</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.name_unknown">
+        <source>ender.routing.name_unknown</source>
+        <target>Масир бо ин ном дастрас нест.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid">
+        <source>ender.routing.fragment_invalid</source>
+        <target>Пораи URL нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.method_required">
+        <source>ender.routing.method_required</source>
+        <target>Барои масир ҳадди ақал як усули HTTP лозим аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate">
+        <source>ender.routing.name_invalid_or_duplicate</source>
+        <target>Номи масир нодуруст аст ё аллакай истифода мешавад.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate">
+        <source>ender.routing.parameter_duplicate</source>
+        <target>Дар масир як параметр чанд маротиба эълон шудааст.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.parameter_missing">
+        <source>ender.routing.parameter_missing</source>
+        <target>Яке аз параметрҳои ҳатмии масир мавҷуд нест.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.path_invalid">
+        <source>ender.routing.path_invalid</source>
+        <target>Роҳи масир бояд бо аломати «/» оғоз шавад.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid">
+        <source>ender.routing.pattern_invalid</source>
+        <target>Қолаби масир нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.query_invalid">
+        <source>ender.routing.query_invalid</source>
+        <target>Дархости URL дорои қимате мебошад, ки дастгирӣ намешавад.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.query_too_deep">
+        <source>ender.routing.query_too_deep</source>
+        <target>Дархости URL дорои сатҳҳои аз ҳад зиёди лонагузорист.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

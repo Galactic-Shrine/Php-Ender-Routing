@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ceb" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>Ang wala</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>Ang ngalan nga ruta mao ang wala.</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>Ang usa ka declared route mao ang wala sa usa ka ruta, ngalan, o HTTP nga mga metod.</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>Ang URL fragment mao ang invalid.</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>Ang ruta nagkakaiban ang minimum nga usa ka HTTP method.</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>Ang ngalan sa ruta mao ang invalid o kini mao ang usa ka.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>Ang ruta nag-an-an sa usa ka parameter sa usa ka tuig.</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>Ang usa ka parameter sa ruta mao ang wala.</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>Ang lalong lalong mao ang kinahanglan nga nag-unlad sa isang slash.</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>Ang lalong pattern mao ang invalid.</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>Ang URL query mao ang usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa ka usa.</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>Ang URL query mao ang usa ka tanang mga level of nesting.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

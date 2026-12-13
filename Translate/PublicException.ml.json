@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "കണ്ടെത്താനില്ല",
+  "ender.routing.name_unknown": "എന്നാൽ പേരിലുള്ള വഴി ലഭ്യമല്ല.",
+  "ender.routing.attribute_invalid": "ഒരു വാഗ്ദാനം വഴി, പേരു, അല്ലെങ്കിൽ HTTP മാതൃകകൾ നഷ്ടപ്പെടുന്നു.",
+  "ender.routing.fragment_invalid": "URL ന്റെ ഭാഗം അസാധാരണമാണ്.",
+  "ender.routing.method_required": "ഒരു HTTP വഴി ഒരു HTTP വഴി വേണം.",
+  "ender.routing.name_invalid_or_duplicate": "ഡ്രൈവറേഷൻ നമ്പർ ഇപ്പോൾ ഉപയോഗിക്കുന്ന അല്ലെങ്കിൽ അവിശ്വസനീയമാണ്.",
+  "ender.routing.parameter_duplicate": "ഒരു തവണയും ഒരേ പാർഡർ ഒരു തവണയും കാണുന്നു.",
+  "ender.routing.parameter_missing": "ആവശ്യമായ റോഡിലെ ഒരു പാർഡർ നഷ്ടപ്പെടുന്നു.",
+  "ender.routing.path_invalid": "റോഡുകൾ ഒരു ദ്വീപില് തുടങ്ങണം.",
+  "ender.routing.pattern_invalid": "റോഡിലെ റോഡുകൾ അവിശ്വസനീയമാണ്.",
+  "ender.routing.query_invalid": "URL ചോദ്യം ഒരു സഹായമില്ലാത്ത വില ഉണ്ട്.",
+  "ender.routing.query_too_deep": "URL ചോദ്യം വളരെ കുറവാണ്."
+}

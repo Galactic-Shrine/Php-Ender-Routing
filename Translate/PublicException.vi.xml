@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Không tìm thấy</text>
+  <text key="ender.routing.name_unknown">Không có đường tên.</text>
+  <text key="ender.routing.attribute_invalid">Một lộ trình được thông báo là thiếu phương pháp, tên, hoặc HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Mảnh URL không hợp lệ.</text>
+  <text key="ender.routing.method_required">Đường đi đòi hỏi ít nhất một phương pháp HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Tên đường không hợp lệ hoặc đang được dùng.</text>
+  <text key="ender.routing.parameter_duplicate">Con đường này tuyên bố cùng một tham số hơn một lần.</text>
+  <text key="ender.routing.parameter_missing">Thiếu một tham số lộ trình cần thiết.</text>
+  <text key="ender.routing.path_invalid">Đường đi phải bắt đầu bằng một nhát chém.</text>
+  <text key="ender.routing.pattern_invalid">Đường đi không hợp lệ.</text>
+  <text key="ender.routing.query_invalid">Truy vấn URL chứa một giá trị không được hỗ trợ.</text>
+  <text key="ender.routing.query_too_deep">Truy vấn URL chứa quá nhiều cấp làm tổ.</text>
+</translations>

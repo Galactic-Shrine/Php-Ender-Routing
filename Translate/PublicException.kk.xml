@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Жұқа қабаттар</text>
+  <text key="ender.routing.name_unknown">Олардың маршруттер қаншамады.</text>
+  <text key="ender.routing.attribute_invalid">Қаланың тұрақты тұрғындарының саны 1 адамды құрайды, 1 адамды құрайды, 1 адамды құрайды және 1 адамды құрайды.</text>
+  <text key="ender.routing.fragment_invalid">URL фрагмент қауымдастырылған.</text>
+  <text key="ender.routing.method_required">Қандай-ақ HTTP методы бар.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Ауыз ішінен қайтадан қайтадан қайтадан қайтадан қайтадан қайта</text>
+  <text key="ender.routing.parameter_duplicate">Қаланың тұрақты тұрғындарының параметрті бірқатар құттықтылады.</text>
+  <text key="ender.routing.parameter_missing">Қаланың тұрақты тұрғындарының параметрі бар.</text>
+  <text key="ender.routing.path_invalid">Қазіргі уақытта маршруттер бір-бірінен бір-бірінен бір-бірінен бір-бірінен бір-бірінен.</text>
+  <text key="ender.routing.pattern_invalid">Есімдік маршруттер ескерту.</text>
+  <text key="ender.routing.query_invalid">Қандай-ақ, URL-дер мен қанақтар мен қанақтар мен қанақтар бар.</text>
+  <text key="ender.routing.query_too_deep">Қандай-ақ, URL-дер қосылымды өңдеуге өңдеуге өңдеу.</text>
+</translations>

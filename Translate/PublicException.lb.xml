@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Et gëtt</text>
+  <text key="ender.routing.name_unknown">De Routen ass net verfügbar.</text>
+  <text key="ender.routing.attribute_invalid">Et erkläert Routen ass säi Routen, Numm oder HTTP Methoden.</text>
+  <text key="ender.routing.fragment_invalid">D&#x27;URL Fragment ass invalid.</text>
+  <text key="ender.routing.method_required">D&#x27;Route braucht mindestens eng HTTP Methode.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">D&#x27;Routen Numm ass invalid oder schon an Gebrauch.</text>
+  <text key="ender.routing.parameter_duplicate">D&#x27;Route deklaréiert déi selwecht Parameter méi wéi eng Mal.</text>
+  <text key="ender.routing.parameter_missing">Et gëtt e gewäschte Routenparameter vermischt.</text>
+  <text key="ender.routing.path_invalid">D&#x27;Route muss mat engem Slach starten.</text>
+  <text key="ender.routing.pattern_invalid">D&#x27;Route pattern ass invalid.</text>
+  <text key="ender.routing.query_invalid">D&#x27;URL Quéris enthält eng unsupported Wert.</text>
+  <text key="ender.routing.query_too_deep">D&#x27;URL Qualitéit enthält zu viel Niveau vu Nesting.</text>
+</translations>

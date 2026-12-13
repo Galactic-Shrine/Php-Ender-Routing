@@ -1,0 +1,13 @@
+{
+  "ender.routing.not_found": "Ёфт нашуд",
+  "ender.routing.name_unknown": "Масир бо ин ном дастрас нест.",
+  "ender.routing.fragment_invalid": "Пораи URL нодуруст аст.",
+  "ender.routing.method_required": "Барои масир ҳадди ақал як усули HTTP лозим аст.",
+  "ender.routing.name_invalid_or_duplicate": "Номи масир нодуруст аст ё аллакай истифода мешавад.",
+  "ender.routing.parameter_duplicate": "Дар масир як параметр чанд маротиба эълон шудааст.",
+  "ender.routing.parameter_missing": "Яке аз параметрҳои ҳатмии масир мавҷуд нест.",
+  "ender.routing.path_invalid": "Роҳи масир бояд бо аломати «/» оғоз шавад.",
+  "ender.routing.pattern_invalid": "Қолаби масир нодуруст аст.",
+  "ender.routing.query_invalid": "Дархости URL дорои қимате мебошад, ки дастгирӣ намешавад.",
+  "ender.routing.query_too_deep": "Дархости URL дорои сатҳҳои аз ҳад зиёди лонагузорист."
+}

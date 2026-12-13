@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">ત્યારબાદ</text>
+  <text key="ender.routing.name_unknown">ન્યૂઝીલેન્ડના આંકડા અનુસાર, ન્યૂઝીલેન્ડના આંકડા અનુસાર, ન્યૂઝીલેન્ડના આંકડા અનુસાર, ન્યૂઝીલેન્ડના આંકડા અનુસાર, ન્યૂઝીલેન્ડના આંકડા અનુસાર, ન્યૂઝીલેન્ડના આંકડા અનુસાર.</text>
+  <text key="ender.routing.attribute_invalid">આ પ્રસંગે કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સંદર્ભે, કાયદાના સં</text>
+  <text key="ender.routing.fragment_invalid">URL ક્રેડિટ સામાન્ય છે.</text>
+  <text key="ender.routing.method_required">HTTP સામાન્ય રીતે HTTP સામાન્ય રીતે સામાન્ય રીતે સામાન્ય છે.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">આ જનરલ ન્યૂઝીલેન્ડના આંકડા મુજબ, ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલેન્ડના ન્યૂઝીલે</text>
+  <text key="ender.routing.parameter_duplicate">ટાઇમ્સ એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં એકાઉન્ટમાં છે.</text>
+  <text key="ender.routing.parameter_missing">સતત સતત સતત સતત સતત સતત સતત સતત સતત સતત સતત સતત સતત સતત સતત</text>
+  <text key="ender.routing.path_invalid">જોકે, રોકાણકારોને અલગ અલગ અલગ અલગ અલગ છે.</text>
+  <text key="ender.routing.pattern_invalid">Route patterns invalid છે.</text>
+  <text key="ender.routing.query_invalid">URL query પર એક સત્તાવાર કિંમત છે.</text>
+  <text key="ender.routing.query_too_deep">URL query માં આખું નક્કી કરવામાં આવે છે.</text>
+</translations>

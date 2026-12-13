@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Nije pronađeno",
+  "ender.routing.name_unknown": "Nazivani put nije dostupan.",
+  "ender.routing.attribute_invalid": "Izjavljena staza nedostaje svoje staze, ime ili HTTP metode.",
+  "ender.routing.fragment_invalid": "URL fragmenti su nevažeći.",
+  "ender.routing.method_required": "Potrebna je najmanje jedna HTTP metoda.",
+  "ender.routing.name_invalid_or_duplicate": "Ime putovanja je nevažeće ili je već u uporabi.",
+  "ender.routing.parameter_duplicate": "Cesta izjavljuje isti parametar više od jednom.",
+  "ender.routing.parameter_missing": "Nedostaje potrebni parametar putovanja.",
+  "ender.routing.path_invalid": "Cesta mora početi sa slashom.",
+  "ender.routing.pattern_invalid": "Cestni model je nevažeći.",
+  "ender.routing.query_invalid": "URL upit sadrži nepodrženu vrednost.",
+  "ender.routing.query_too_deep": "URL upit sadrži previše razina nestanja."
+}

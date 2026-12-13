@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">အဆိုပါမရှိ</text>
+  <text key="ender.routing.name_unknown">အဆိုပါ Route ကိုရရှိနိုင်မဟုတ်။</text>
+  <text key="ender.routing.attribute_invalid">အဆိုပါ HTTP လမ်း, အဆိုပါ HTTP လမ်း, အဆိုပါ HTTP လမ်း, အဆိုပါ HTTP လမ်း, အဆိုပါ HTTP လမ်း, အဆိုပါ HTTP လမ်း, အဆိုပါ HTTP လမ်း.</text>
+  <text key="ender.routing.fragment_invalid">အဆိုပါ URL ကို Fragment ကို invalid ဖြစ်ပါသည်။</text>
+  <text key="ender.routing.method_required">အဆိုပါ Route ကို HTTP ၏နည်းပညာတစ်ခုကိုလိုအပ်ပါသည်။</text>
+  <text key="ender.routing.name_invalid_or_duplicate">အဆိုပါ Route Name ကို invalid ဖြစ်ပါတယ် သို့မဟုတ်သုံးပြီးဖြစ်ပါတယ်.</text>
+  <text key="ender.routing.parameter_duplicate">အဆိုပါ Route ကို တစ်ခုမဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်မဟုတ်</text>
+  <text key="ender.routing.parameter_missing">အဆိုပါ Route parameters တွေကိုအချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်အချိန်</text>
+  <text key="ender.routing.path_invalid">အဆိုပါ Route ကိုအနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်အနည်းငယ်</text>
+  <text key="ender.routing.pattern_invalid">အဆိုပါ Route ကိုအခြေခံဖြစ်ပါတယ်။</text>
+  <text key="ender.routing.query_invalid">အဆိုပါ URL query တစ်ဦးအထောက်ပံ့ဖြိုးတိုးတက်မဖြစ်ပါတယ်.</text>
+  <text key="ender.routing.query_too_deep">အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL အဆိုပါ URL</text>
+</translations>

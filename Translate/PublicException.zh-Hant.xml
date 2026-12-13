@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">找不到</text>
+  <text key="ender.routing.name_unknown">已命名的路由沒有取用。</text>
+  <text key="ender.routing.attribute_invalid">已宣佈的路由正在錯過其路由、取名或 HTTP 方法。</text>
+  <text key="ender.routing.fragment_invalid">URL相片不合法。</text>
+  <text key="ender.routing.method_required">此路由需要至少一個 HTTP 方法。</text>
+  <text key="ender.routing.name_invalid_or_duplicate">路由名稱無效或已使用。</text>
+  <text key="ender.routing.parameter_duplicate">路由不只一次地宣告同樣的參數。</text>
+  <text key="ender.routing.parameter_missing">缺少需要的路由參數。</text>
+  <text key="ender.routing.path_invalid">路由必須由斜線起步.</text>
+  <text key="ender.routing.pattern_invalid">路由模式不合法。</text>
+  <text key="ender.routing.query_invalid">URL 查詢中包含不支援的值。</text>
+  <text key="ender.routing.query_too_deep">URL 查詢中包含太多相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相</text>
+</translations>

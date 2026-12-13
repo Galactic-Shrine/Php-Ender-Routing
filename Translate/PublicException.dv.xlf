@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="dv" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found">
+        <source>ender.routing.not_found</source>
+        <target>ނުފެނުނު</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

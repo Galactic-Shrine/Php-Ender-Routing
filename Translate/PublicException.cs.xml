@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Nenalezeno</text>
+  <text key="ender.routing.name_unknown">Pojmenovaná trasa je nedostupná.</text>
+  <text key="ender.routing.attribute_invalid">Deklarovaná trasa postrádá cestu, jméno nebo HTTP metody.</text>
+  <text key="ender.routing.fragment_invalid">Úlomek URL je neplatný.</text>
+  <text key="ender.routing.method_required">Trasa vyžaduje nejméně jednu HTTP metodu.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Název trasy je neplatný nebo se již používá.</text>
+  <text key="ender.routing.parameter_duplicate">Trasa vykazuje stejný parametr více než jednou.</text>
+  <text key="ender.routing.parameter_missing">Chybí požadovaný parametr trasy.</text>
+  <text key="ender.routing.path_invalid">Trasa musí začít lomítkem.</text>
+  <text key="ender.routing.pattern_invalid">Trasa je neplatná.</text>
+  <text key="ender.routing.query_invalid">URL dotaz obsahuje nepodporovanou hodnotu.</text>
+  <text key="ender.routing.query_too_deep">URL dotaz obsahuje příliš mnoho úrovní hnízdění.</text>
+</translations>

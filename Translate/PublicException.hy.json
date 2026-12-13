@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Չինաստանում գտնվել է",
+  "ender.routing.name_unknown": "Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված։",
+  "ender.routing.attribute_invalid": "Ներկայացված ճանապարհը կորցնում է իր ճանապարհը, անունը, կամ HTTP- ի միջոցները:",
+  "ender.routing.fragment_invalid": "URL-ը սխալ է։",
+  "ender.routing.method_required": "Ճանապարհորդության համար անհրաժեշտ է առնվազն մեկ HTTP-ն:",
+  "ender.routing.name_invalid_or_duplicate": "Ճանապարհորդության անունը անպայման է կամ արդեն օգտագործվում է:",
+  "ender.routing.parameter_duplicate": "Ավելի քան մեկ անգամ ճանապարհը նշում է նույն մանրամասը:",
+  "ender.routing.parameter_missing": "Անհրաժեշտ ճանապարհային մանրամասը կորցնում է.",
+  "ender.routing.path_invalid": "Ճանապարհորդությունը պետք է սկսվի քայլով.",
+  "ender.routing.pattern_invalid": "Ճանապարհորդության քայլը անպայման է.",
+  "ender.routing.query_invalid": "URL-ի հարցազրույցը կունենա չափազանց աջակցված արժեքը:",
+  "ender.routing.query_too_deep": "URL-ի հարցազրույցը կունենա շատ քաղցկեղի քանակը:"
+}

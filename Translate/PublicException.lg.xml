@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Buli</text>
+  <text key="ender.routing.name_unknown">Inyama Road is not available.</text>
+  <text key="ender.routing.attribute_invalid">A a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a</text>
+  <text key="ender.routing.fragment_invalid">URL Fragment ne na.</text>
+  <text key="ender.routing.method_required">Waya waya waya waya waya waya waya waya waya</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Inyama ya Ruta ya ku ku ku ku ku.</text>
+  <text key="ender.routing.parameter_duplicate">Ruta ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku</text>
+  <text key="ender.routing.parameter_missing">Inyanye a waye a waye a waye.</text>
+  <text key="ender.routing.path_invalid">Road Road ku ku ku ku ku ku ku ku ku ku ku ku ku ku</text>
+  <text key="ender.routing.pattern_invalid">Waya Waya Waya Waya Waya</text>
+  <text key="ender.routing.query_invalid">URL kwag-ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+  <text key="ender.routing.query_too_deep">URL kwag-a ku ku ku ku ku ku ku ku.</text>
+</translations>

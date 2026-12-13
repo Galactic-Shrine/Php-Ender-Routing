@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Nem található</text>
+  <text key="ender.routing.name_unknown">A megadott útvonal nem elérhető.</text>
+  <text key="ender.routing.attribute_invalid">A bejelentett útvonal nem felel meg az útvonalának, nevének vagy HTTP módszereinek.</text>
+  <text key="ender.routing.fragment_invalid">Az URL töredék érvénytelen.</text>
+  <text key="ender.routing.method_required">Az útvonal legalább egy HTTP módszert igényel.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Az útvonal neve érvénytelen vagy már használatban van.</text>
+  <text key="ender.routing.parameter_duplicate">Az útvonal ugyanazt a paramétert egynél többször jelenti be.</text>
+  <text key="ender.routing.parameter_missing">Hiányzik egy szükséges útvonalparaméter.</text>
+  <text key="ender.routing.path_invalid">Az útvonalnak egy slaggal kell kezdődnie.</text>
+  <text key="ender.routing.pattern_invalid">Az útvonalminta érvénytelen.</text>
+  <text key="ender.routing.query_invalid">Az URL lekérdezés nem támogatott értéket tartalmaz.</text>
+  <text key="ender.routing.query_too_deep">Az URL lekérdezés túl sok fészkelési szintet tartalmaz.</text>
+</translations>

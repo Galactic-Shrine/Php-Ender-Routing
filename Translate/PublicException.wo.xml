@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Wolof</text>
+  <text key="ender.routing.name_unknown">Yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii, yii.</text>
+  <text key="ender.routing.attribute_invalid">Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh!</text>
+  <text key="ender.routing.fragment_invalid">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.routing.method_required">Route ci baag ci baag ci baag ci baag ci baag.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Route name is invalid or already in use. - Route name is invalid or already in use.</text>
+  <text key="ender.routing.parameter_duplicate">Route-ni-ni-ni-ni-ni-ni-ni-ni-ni-ni.</text>
+  <text key="ender.routing.parameter_missing">Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh! – Yu-Gi-Oh!</text>
+  <text key="ender.routing.path_invalid">Route moet begin met a slash.</text>
+  <text key="ender.routing.pattern_invalid">Route pattern is invalid.</text>
+  <text key="ender.routing.query_invalid">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.routing.query_too_deep">URL query-ni bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi</text>
+</translations>

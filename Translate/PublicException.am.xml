@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">አግኝቷል</text>
+  <text key="ender.routing.name_unknown">በይነዚህ መንገድ ማግኘት አይችልም.</text>
+  <text key="ender.routing.attribute_invalid">አንድ የተመሠረተ ሮለል የሮለል, ስም, ወይም HTTP መሣሪያዎች አግኝቷል.</text>
+  <text key="ender.routing.fragment_invalid">የ URL ፎቶ አግኝቷል.</text>
+  <text key="ender.routing.method_required">አንድ HTTP መሣሪያ አንድ HTTP መሣሪያ ያስፈልጋል.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">የሽያጭ ስም አግኝቷል ወይም በሽያጭ ላይ ነው.</text>
+  <text key="ender.routing.parameter_duplicate">የሽያጭ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ</text>
+  <text key="ender.routing.parameter_missing">የጉዞ parameters የሚፈልጉ ናቸው.</text>
+  <text key="ender.routing.path_invalid">የሽያጭ መንገድ በሽያጭ ጋር የተመሠረተ ነው.</text>
+  <text key="ender.routing.pattern_invalid">የጉዞ ሞዴል አግኝቷል.</text>
+  <text key="ender.routing.query_invalid">የ URL ፎቶዎች የተወሰነ ጥቅል ያካትታል.</text>
+  <text key="ender.routing.query_too_deep">የ URL መስፈርቶች በጣም ብዙ ደረጃዎች ላይ የተወሰነ ነው.</text>
+</translations>

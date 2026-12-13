@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Shiinaha</text>
+  <text key="ender.routing.name_unknown">Maqaalka waa mid ka mid ka mid ah.</text>
+  <text key="ender.routing.attribute_invalid">Xalabka ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan, ku saabsan.</text>
+  <text key="ender.routing.fragment_invalid">Haku URL waa in aad u dhismaha.</text>
+  <text key="ender.routing.method_required">HTTP waa mid ka mid ka mid ka mid ka mid ka mid ka mid ah.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Dhammaanka waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.routing.parameter_duplicate">Ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.routing.parameter_missing">Ka mid ah oo ka mid ka mid ka mid ah oo ka mid ah oo ka mid ah.</text>
+  <text key="ender.routing.path_invalid">Ka mid ah oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.</text>
+  <text key="ender.routing.pattern_invalid">Maqaalka waa mid ka mid ka mid ah.</text>
+  <text key="ender.routing.query_invalid">Haku URL ayaa ku saabsan mid ah oo ku saabsan mid ah oo ku saabsan.</text>
+  <text key="ender.routing.query_too_deep">Haku URL ayaa ku saabsan ka mid ka mid ka mid ka mid ka mid.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">nie gevind</text>
+  <text key="ender.routing.name_unknown">Die genoemde pad is nie beskikbaar nie.</text>
+  <text key="ender.routing.attribute_invalid">&#x27;N aangekondig pad mis sy pad, naam, of HTTP-metode.</text>
+  <text key="ender.routing.fragment_invalid">Die URL-fragment is onvoldoende.</text>
+  <text key="ender.routing.method_required">Die route vereis ten minste &#x27;n HTTP metode.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Die naam van die route is onvoldoende of reeds in gebruik.</text>
+  <text key="ender.routing.parameter_duplicate">Die pad verklaar dieselfde parameter meer as &#x27;n keer.</text>
+  <text key="ender.routing.parameter_missing">&#x27;N vereiste routeparameter is gebly.</text>
+  <text key="ender.routing.path_invalid">Die pad moet met &#x27;n slash begin.</text>
+  <text key="ender.routing.pattern_invalid">Die route is onbetaalbaar.</text>
+  <text key="ender.routing.query_invalid">Die URL-vraag bevat &#x27;n nie ondersteunde waarde.</text>
+  <text key="ender.routing.query_too_deep">Die URL-vraag bevat te baie vlakke van nesting.</text>
+</translations>

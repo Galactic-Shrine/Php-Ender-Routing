@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Nun foi atopáu</text>
+  <text key="ender.routing.name_unknown">La ruta denominada nun ye accesible.</text>
+  <text key="ender.routing.attribute_invalid">Una ruta declarada perde la so ruta, nome, o métodos HTTP.</text>
+  <text key="ender.routing.fragment_invalid">El fragmentu d&#x27;URL ye invalida.</text>
+  <text key="ender.routing.method_required">La ruta requieren al menos un método HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">El nome de la ruta ye invalida o yá en utilización.</text>
+  <text key="ender.routing.parameter_duplicate">La ruta declara&#x27;l mesmu parámetru más d&#x27;una vegada.</text>
+  <text key="ender.routing.parameter_missing">Un parámetru de ruta necesariu falte.</text>
+  <text key="ender.routing.path_invalid">El percorríu de la ruta tien de empezar con un escañu.</text>
+  <text key="ender.routing.pattern_invalid">El patrón de ruta ye invalida.</text>
+  <text key="ender.routing.query_invalid">La query URL contién un valor non soportáu.</text>
+  <text key="ender.routing.query_too_deep">El URL query contién demasiáu niveles de nesting.</text>
+</translations>

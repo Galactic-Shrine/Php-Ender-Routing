@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ngena ngemvume",
+  "ender.routing.name_unknown": "Uhlobo lokukhipha lokukhipha.",
+  "ender.routing.attribute_invalid": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi",
+  "ender.routing.fragment_invalid": "I-URL Fragment isikhumba.",
+  "ender.routing.method_required": "Umhlahlandlela kulinganiswe nge-HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi.",
+  "ender.routing.parameter_duplicate": "Uhlobo lokukhipha lokukhipha lokukhipha lokukhipha lokukhipha.",
+  "ender.routing.parameter_missing": "Umphumela umphumela umphumela umphumela umphumela",
+  "ender.routing.path_invalid": "Uhlobo lokushisa kufanele lokushisa nge slash.",
+  "ender.routing.pattern_invalid": "Umhlahlandlela umhlahlandlela.",
+  "ender.routing.query_invalid": "Iwebhusayithi ye-URL inguqulelo ye-Unsupported value.",
+  "ender.routing.query_too_deep": "Ukulungiswa kwe-URL inguqulelo inguqulelo kakhulu."
+}

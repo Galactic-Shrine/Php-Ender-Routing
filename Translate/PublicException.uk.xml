@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Не знайдено</text>
+  <text key="ender.routing.name_unknown">Ім&#x27;яний маршрут не доступний.</text>
+  <text key="ender.routing.attribute_invalid">Оголошено маршрут відсутній його шлях, ім&#x27;я або HTTP-методи.</text>
+  <text key="ender.routing.fragment_invalid">Фрагмент URL недійсний.</text>
+  <text key="ender.routing.method_required">Маршрут вимагає принаймні одного способу HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Назва маршруту недійсна або вже у використанні.</text>
+  <text key="ender.routing.parameter_duplicate">Маршрут декларує той самий параметр більше одного разу.</text>
+  <text key="ender.routing.parameter_missing">Необхідний параметр маршруту відсутній.</text>
+  <text key="ender.routing.path_invalid">Шлях маршруту повинен починатися з вії.</text>
+  <text key="ender.routing.pattern_invalid">Візерунок маршруту недійсний.</text>
+  <text key="ender.routing.query_invalid">Запит URL містить непідтримуваний значення.</text>
+  <text key="ender.routing.query_too_deep">Запит URL містить занадто багато рівнів гніздування.</text>
+</translations>

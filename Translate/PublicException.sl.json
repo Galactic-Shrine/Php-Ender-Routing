@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ni najdeno",
+  "ender.routing.name_unknown": "Poimenovana pot ni dosegljiva.",
+  "ender.routing.attribute_invalid": "Na navedeni poti manjkajo njena pot, ime ali metode HTTP.",
+  "ender.routing.fragment_invalid": "Odlomek URL je neveljaven.",
+  "ender.routing.method_required": "Trasa zahteva vsaj eno metodo HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Ime poti je neveljavno ali pa je že v uporabi.",
+  "ender.routing.parameter_duplicate": "Trasa več kot enkrat razglasi isti parameter.",
+  "ender.routing.parameter_missing": "Manjka zahtevan parameter poti.",
+  "ender.routing.path_invalid": "Pot se mora začeti s poševnico.",
+  "ender.routing.pattern_invalid": "Vzorec poti je neveljaven.",
+  "ender.routing.query_invalid": "Poizvedba URL- ja vsebuje nepodprto vrednost.",
+  "ender.routing.query_too_deep": "URL poizvedba vsebuje preveč stopenj gnezdenja."
+}

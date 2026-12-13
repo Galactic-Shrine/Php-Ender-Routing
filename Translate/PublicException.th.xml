@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">ไม่พบ</text>
+  <text key="ender.routing.name_unknown">ไม่มีเส้นทางที่มีชื่อ</text>
+  <text key="ender.routing.attribute_invalid">เส้น ทาง ที่ ได้ รับ การ ประกาศ ว่า เป็น เส้น ทาง ที่ ไม่ มี ทาง เดิน, ชื่อ, หรือ วิธี การ ของ ไฮตส์.</text>
+  <text key="ender.routing.fragment_invalid">ชิ้นส่วนที่อยู่ URL ไม่ถูกต้อง</text>
+  <text key="ender.routing.method_required">เส้นทางต้องการอย่างน้อยหนึ่งวิธี HTTP</text>
+  <text key="ender.routing.name_invalid_or_duplicate">ชื่อเส้นทางไม่ถูกต้อง หรืออยู่ในการใช้งานอยู่แล้ว</text>
+  <text key="ender.routing.parameter_duplicate">เส้นทางประกาศพารามิเตอร์เดียวกันมากกว่าหนึ่งครั้ง</text>
+  <text key="ender.routing.parameter_missing">ไม่มีพารามิเตอร์เส้นทางที่ต้องการ</text>
+  <text key="ender.routing.path_invalid">เส้นทางต้องเริ่มจากรอยขีดข่วน</text>
+  <text key="ender.routing.pattern_invalid">รูปแบบเส้นทางไม่ถูกต้อง</text>
+  <text key="ender.routing.query_invalid">การสืบค้นที่อยู่ URL มีค่าที่ไม่รองรับ</text>
+  <text key="ender.routing.query_too_deep">การสืบค้นที่อยู่ URL มีระดับการทํารังมากเกินไป</text>
+</translations>

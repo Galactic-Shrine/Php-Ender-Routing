@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ne trovita",
+  "ender.routing.name_unknown": "La nomita vojo estas neatingebla.",
+  "ender.routing.attribute_invalid": "deklarita itinero sopiras sian padon, nomon, aŭ HTTP-metodojn.",
+  "ender.routing.fragment_invalid": "La URL-fragmento estas malvalida.",
+  "ender.routing.method_required": "La itinero postulas almenaŭ unu HTTP-metodon.",
+  "ender.routing.name_invalid_or_duplicate": "La nomo estas malvalida aŭ jam en uzo.",
+  "ender.routing.parameter_duplicate": "La vojo deklaras la saman parametron pli ol unufoje.",
+  "ender.routing.parameter_missing": "Bezonata itinero parametro mankas.",
+  "ender.routing.path_invalid": "La vojo devas komenci per oblikvo.",
+  "ender.routing.pattern_invalid": "La itinero kiun padrono estas malvalida.",
+  "ender.routing.query_invalid": "La URL-query enhavas nepruvitan valoron.",
+  "ender.routing.query_too_deep": "La URL-query enhavas tro multajn nivelojn de nestumado."
+}

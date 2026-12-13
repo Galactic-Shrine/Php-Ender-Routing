@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Nem található",
+  "ender.routing.name_unknown": "A megadott útvonal nem elérhető.",
+  "ender.routing.attribute_invalid": "A bejelentett útvonal nem felel meg az útvonalának, nevének vagy HTTP módszereinek.",
+  "ender.routing.fragment_invalid": "Az URL töredék érvénytelen.",
+  "ender.routing.method_required": "Az útvonal legalább egy HTTP módszert igényel.",
+  "ender.routing.name_invalid_or_duplicate": "Az útvonal neve érvénytelen vagy már használatban van.",
+  "ender.routing.parameter_duplicate": "Az útvonal ugyanazt a paramétert egynél többször jelenti be.",
+  "ender.routing.parameter_missing": "Hiányzik egy szükséges útvonalparaméter.",
+  "ender.routing.path_invalid": "Az útvonalnak egy slaggal kell kezdődnie.",
+  "ender.routing.pattern_invalid": "Az útvonalminta érvénytelen.",
+  "ender.routing.query_invalid": "Az URL lekérdezés nem támogatott értéket tartalmaz.",
+  "ender.routing.query_too_deep": "Az URL lekérdezés túl sok fészkelési szintet tartalmaz."
+}

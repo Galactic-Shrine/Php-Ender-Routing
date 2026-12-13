@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "teu ditemui",
+  "ender.routing.name_unknown": "Rute nu disebutkeun teu tersedia.",
+  "ender.routing.attribute_invalid": "Rute anu diisytiharkeun munggaran laluan, nama, atawa metode HTTP.",
+  "ender.routing.fragment_invalid": "Paragraf URL teu sah.",
+  "ender.routing.method_required": "Rute kudu minimum hiji metode HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Nama laluan teu sahna atawa geus dipaké.",
+  "ender.routing.parameter_duplicate": "Rute anu nyadiakeun parameter anu sama leuwih ti sekali.",
+  "ender.routing.parameter_missing": "Parameter lalampahan anu dibutuhkeun.",
+  "ender.routing.path_invalid": "Jalan harus dimimitian kalawan slash.",
+  "ender.routing.pattern_invalid": "Ruteur ieu teu dilakukeun.",
+  "ender.routing.query_invalid": "URL query ngabogaan nilai non-supported.",
+  "ender.routing.query_too_deep": "URL query ngabogaan terlalu banyak tingkat nuh."
+}

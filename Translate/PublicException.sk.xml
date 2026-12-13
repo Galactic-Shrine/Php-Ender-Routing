@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Nenájdené</text>
+  <text key="ender.routing.name_unknown">Menovaná trasa je nedostupná.</text>
+  <text key="ender.routing.attribute_invalid">Vyhlásenou trasou chýba jej cesta, názov alebo metódy HTTP.</text>
+  <text key="ender.routing.fragment_invalid">fragment URL je neplatný.</text>
+  <text key="ender.routing.method_required">Trasa vyžaduje aspoň jednu HTTP metódu.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Názov trasy je neplatný alebo sa už používa.</text>
+  <text key="ender.routing.parameter_duplicate">Trasa vyhlasuje ten istý parameter viac ako raz.</text>
+  <text key="ender.routing.parameter_missing">Chýba požadovaný parameter trasy.</text>
+  <text key="ender.routing.path_invalid">Trasa musí začať lomkou.</text>
+  <text key="ender.routing.pattern_invalid">Vzorec trasy je neplatný.</text>
+  <text key="ender.routing.query_invalid">Dotaz na URL obsahuje nepodporovanú hodnotu.</text>
+  <text key="ender.routing.query_too_deep">Dotaz na URL obsahuje príliš veľa úrovní hniezdenia.</text>
+</translations>

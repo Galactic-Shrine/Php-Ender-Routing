@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Yn dangos",
+  "ender.routing.name_unknown": "Mae'r tragedio yn cael ei ddefnyddio.",
+  "ender.routing.attribute_invalid": "Mae'r rweth yn cael ei wneud yn y rweth, y rweth, o rweth, o rweth HTTP.",
+  "ender.routing.fragment_invalid": "Mae'r ffatri URL yn defnyddol.",
+  "ender.routing.method_required": "Mae'r tragedyn yn cael ei ddefnyddio ar gyfer y tragedyn HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Mae'r llwysau y llwysau yn cael ei ddefnyddio neu yn cael ei ddefnyddio.",
+  "ender.routing.parameter_duplicate": "Mae'r tragedio yn cael ei wneud i'r ffeil o'r ffeil o'r ffeil o'r ffeil.",
+  "ender.routing.parameter_missing": "Mae'r parametr tragedio yn cael ei ddefnyddio.",
+  "ender.routing.path_invalid": "Mae'r tragedyn yn cael ei wneud yn cael ei wneud yn cael eu slash.",
+  "ender.routing.pattern_invalid": "Mae'r tragedyn yn cael ei ddefnyddio.",
+  "ender.routing.query_invalid": "Mae'r cwsmeriaid URL yn cael ei wneud yn y cwsmeriaid yn cael ei wneud yn y cwsmeriaid.",
+  "ender.routing.query_too_deep": "Mae'r cwsmeriaid URL yn cael ei wneud yn fwy o'r ffeil."
+}

@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Табылган эмес",
+  "ender.routing.name_unknown": "Аталган маршрут жеткиликтүү эмес.",
+  "ender.routing.attribute_invalid": "Декларацияланган маршруттун жолу, аталышы же HTTP ыкмалары жок.",
+  "ender.routing.fragment_invalid": "URL фрагменти жараксыз.",
+  "ender.routing.method_required": "Маршрут жок дегенде бир HTTP ыкмасын талап кылат.",
+  "ender.routing.name_invalid_or_duplicate": "Маршруттун аталышы жараксыз же буга чейин колдонулуп келген.",
+  "ender.routing.parameter_duplicate": "Маршрут бир эле параметрди бир нече жолу көрсөтөт.",
+  "ender.routing.parameter_missing": "Керектүү маршрут параметри жок.",
+  "ender.routing.path_invalid": "Жолду кыскартуу менен баштоо керек.",
+  "ender.routing.pattern_invalid": "Жолдун үлгүсү жараксыз.",
+  "ender.routing.query_invalid": "URL сурамжылоосу колдоого алынбаган маанини камтыйт.",
+  "ender.routing.query_too_deep": "URL сурамжылоосунда уя салуунун өтө көп деңгээли бар."
+}

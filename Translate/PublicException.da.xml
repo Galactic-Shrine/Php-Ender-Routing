@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ikke fundet</text>
+  <text key="ender.routing.name_unknown">Den navngivne rute er ikke tilgængelig.</text>
+  <text key="ender.routing.attribute_invalid">En angivet rute mangler sin sti, sit navn eller HTTP-metoder.</text>
+  <text key="ender.routing.fragment_invalid">URL-fragmentet er ugyldigt.</text>
+  <text key="ender.routing.method_required">Ruten kræver mindst én HTTP-metode.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Rutenavnet er ugyldigt eller allerede i brug.</text>
+  <text key="ender.routing.parameter_duplicate">Ruten erklærer den samme parameter mere end én gang.</text>
+  <text key="ender.routing.parameter_missing">Der mangler en krævet ruteparameter.</text>
+  <text key="ender.routing.path_invalid">Rutevejen skal starte med en skråstreg.</text>
+  <text key="ender.routing.pattern_invalid">Rutemønsteret er ugyldigt.</text>
+  <text key="ender.routing.query_invalid">URL-forespørgslen indeholder en ikke understøttet værdi.</text>
+  <text key="ender.routing.query_too_deep">URL-forespørgslen indeholder for mange niveauer af redegørelse.</text>
+</translations>

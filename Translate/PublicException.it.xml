@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Non trovato</text>
+  <text key="ender.routing.name_unknown">Il percorso denominato non è disponibile.</text>
+  <text key="ender.routing.attribute_invalid">Un percorso dichiarato manca il suo percorso, nome o metodi HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Il frammento dell&#x27;URL non è valido.</text>
+  <text key="ender.routing.method_required">Il percorso richiede almeno un metodo HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Il nome del percorso non è valido o già in uso.</text>
+  <text key="ender.routing.parameter_duplicate">Il percorso dichiara lo stesso parametro più di una volta.</text>
+  <text key="ender.routing.parameter_missing">Manca un parametro di percorso richiesto.</text>
+  <text key="ender.routing.path_invalid">Il percorso deve iniziare con uno slash.</text>
+  <text key="ender.routing.pattern_invalid">Il modello di percorso non è valido.</text>
+  <text key="ender.routing.query_invalid">La query URL contiene un valore non supportato.</text>
+  <text key="ender.routing.query_too_deep">La query dell&#x27;URL contiene troppi livelli di nidificazione.</text>
+</translations>

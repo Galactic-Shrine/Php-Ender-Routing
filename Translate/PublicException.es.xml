@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">No se encontró</text>
+  <text key="ender.routing.name_unknown">La ruta no está disponible.</text>
+  <text key="ender.routing.attribute_invalid">Una ruta declarada falta su camino, nombre o métodos HTTP.</text>
+  <text key="ender.routing.fragment_invalid">El fragmento de URL es inválido.</text>
+  <text key="ender.routing.method_required">La ruta requiere al menos un método HTTP.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">El nombre de la ruta es inválido o ya en uso.</text>
+  <text key="ender.routing.parameter_duplicate">La ruta declara el mismo parámetro más de una vez.</text>
+  <text key="ender.routing.parameter_missing">Falta un parámetro de ruta requerido.</text>
+  <text key="ender.routing.path_invalid">El camino de la ruta debe comenzar con un corte.</text>
+  <text key="ender.routing.pattern_invalid">El patrón de ruta es inválido.</text>
+  <text key="ender.routing.query_invalid">La consulta URL contiene un valor sin soporte.</text>
+  <text key="ender.routing.query_too_deep">La consulta URL contiene demasiados niveles de anidación.</text>
+</translations>

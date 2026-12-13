@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Nie znaleziono",
+  "ender.routing.name_unknown": "Nazwa trasy jest niedostępna.",
+  "ender.routing.attribute_invalid": "Nie ma deklarowanej trasy, jej ścieżki, nazwy lub metod HTTP.",
+  "ender.routing.fragment_invalid": "Fragment URL jest nieprawidłowy.",
+  "ender.routing.method_required": "Trasa wymaga co najmniej jednej metody HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Nazwa trasy jest niepoprawna lub już używana.",
+  "ender.routing.parameter_duplicate": "Trasa deklaruje ten sam parametr więcej niż raz.",
+  "ender.routing.parameter_missing": "Brakuje wymaganego parametru trasy.",
+  "ender.routing.path_invalid": "Trasa musi zacząć się od ukośnika.",
+  "ender.routing.pattern_invalid": "Wzór trasy jest nieprawidłowy.",
+  "ender.routing.query_invalid": "Zapytanie URL zawiera nieobsługiwaną wartość.",
+  "ender.routing.query_too_deep": "Zapytanie URL zawiera zbyt wiele poziomów gniazda."
+}

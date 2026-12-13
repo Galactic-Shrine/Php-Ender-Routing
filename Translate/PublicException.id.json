@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Tak Ditemukan",
+  "ender.routing.name_unknown": "Rute bernama tidak tersedia.",
+  "ender.routing.attribute_invalid": "Sebuah rute yang dinyatakan hilang jalan, nama, atau metode HTTP.",
+  "ender.routing.fragment_invalid": "Fragmen URL tidak valid.",
+  "ender.routing.method_required": "Rute ini membutuhkan setidaknya satu metode HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "Nama rute tak valid atau sudah dipakai.",
+  "ender.routing.parameter_duplicate": "Rute menyatakan parameter yang sama lebih dari sekali.",
+  "ender.routing.parameter_missing": "Sebuah parameter rute yang diperlukan hilang.",
+  "ender.routing.path_invalid": "Jalur rute harus dimulai dengan garis miring.",
+  "ender.routing.pattern_invalid": "Pola rute tidak valid.",
+  "ender.routing.query_invalid": "Query URL berisi sebuah nilai yang tidak didukung.",
+  "ender.routing.query_too_deep": "Query URL berisi terlalu banyak tingkat bersarang."
+}

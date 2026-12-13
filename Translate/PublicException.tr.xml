@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">bulunamadı</text>
+  <text key="ender.routing.name_unknown">İsim rotası mevcut değildir.</text>
+  <text key="ender.routing.attribute_invalid">ilan edilen bir rota yolunu, adını veya HTTP yöntemlerini kaçırıyor.</text>
+  <text key="ender.routing.fragment_invalid">URL parçası geçersizdir.</text>
+  <text key="ender.routing.method_required">Yol en az bir HTTP yöntemi gerektirir.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Yol adı geçersiz veya zaten kullanımdadır.</text>
+  <text key="ender.routing.parameter_duplicate">Yol aynı parametreyi bir kereden daha fazla ilan eder.</text>
+  <text key="ender.routing.parameter_missing">Gerekli bir rota parametresi eksik.</text>
+  <text key="ender.routing.path_invalid">Yol yolu bir slash ile başlamalıdır.</text>
+  <text key="ender.routing.pattern_invalid">Yol deseni geçersizdir.</text>
+  <text key="ender.routing.query_invalid">URL sorgusu desteklenmeyen bir değer içeriyor.</text>
+  <text key="ender.routing.query_too_deep">URL sorgusu çok fazla nesting seviyesi içeriyor.</text>
+</translations>

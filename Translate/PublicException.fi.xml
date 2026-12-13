@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ei löytynyt</text>
+  <text key="ender.routing.name_unknown">Nimetty reitti ei ole käytettävissä.</text>
+  <text key="ender.routing.attribute_invalid">Ilmoitettu reitti puuttuu sen polku, nimi tai HTTP menetelmiä.</text>
+  <text key="ender.routing.fragment_invalid">URL-osa on virheellinen.</text>
+  <text key="ender.routing.method_required">Reitti vaatii vähintään yhden HTTP-menetelmän.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Reitin nimi on virheellinen tai jo käytössä.</text>
+  <text key="ender.routing.parameter_duplicate">Reitti ilmoittaa saman parametrin useammin kuin kerran.</text>
+  <text key="ender.routing.parameter_missing">Vaadittu reittiparametri puuttuu.</text>
+  <text key="ender.routing.path_invalid">Reitin on alettava viiltoviivalla.</text>
+  <text key="ender.routing.pattern_invalid">Reittikuvio on virheellinen.</text>
+  <text key="ender.routing.query_invalid">URL-kysely sisältää tukemattoman arvon.</text>
+  <text key="ender.routing.query_too_deep">URL-kyselyssä on liikaa pesimistasoja.</text>
+</translations>

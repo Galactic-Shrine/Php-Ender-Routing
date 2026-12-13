@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="bn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found" xml:space="preserve"><source>Not Found</source><target>পাওয়া যায়নি</target></trans-unit>
+      <trans-unit id="ender.routing.name_unknown" xml:space="preserve"><source>The named route is unavailable.</source><target>নামের কোন রাস্তা পাওয়া যাচ্ছে না ।</target></trans-unit>
+      <trans-unit id="ender.routing.attribute_invalid" xml:space="preserve"><source>A declared route is missing its path, name, or HTTP methods.</source><target>একটি ঘোষণাকৃত রুট, তার পাথ, নাম বা HTTPP পদ্ধতি খুঁজে পাওয়া যাচ্ছে না।</target></trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid" xml:space="preserve"><source>The URL fragment is invalid.</source><target>URL&#x27;টি বৈধ নয়।</target></trans-unit>
+      <trans-unit id="ender.routing.method_required" xml:space="preserve"><source>The route requires at least one HTTP method.</source><target>রুট অন্তত একটি HTTP পদ্ধতি প্রয়োজন।</target></trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate" xml:space="preserve"><source>The route name is invalid or already in use.</source><target>রুটের নাম বৈধ নয় অথবা ইতিমধ্যেই ব্যবহৃত হয়েছে।</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate" xml:space="preserve"><source>The route declares the same parameter more than once.</source><target>রুট একই পরামিতির কথা একবারের বেশি ঘোষণা করে।</target></trans-unit>
+      <trans-unit id="ender.routing.parameter_missing" xml:space="preserve"><source>A required route parameter is missing.</source><target>একটি আবশ্যক রুট প্যারামিটার অনুপস্থিত।</target></trans-unit>
+      <trans-unit id="ender.routing.path_invalid" xml:space="preserve"><source>The route path must start with a slash.</source><target>পাথের প্রারম্ভে &#x27;/&#x27; (স্ল্যাশ চিহ্ন) থাকা আবশ্যক।</target></trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid" xml:space="preserve"><source>The route pattern is invalid.</source><target>রুট বিন্যাস বৈধ নয় ।</target></trans-unit>
+      <trans-unit id="ender.routing.query_invalid" xml:space="preserve"><source>The URL query contains an unsupported value.</source><target>অনুসন্ধানের জন্য উল্লিখিত URL&#x27;র মধ্যে বৈধ নয়।</target></trans-unit>
+      <trans-unit id="ender.routing.query_too_deep" xml:space="preserve"><source>The URL query contains too many levels of nesting.</source><target>অনুসন্ধানের জন্য উল্লিখিত URI-র সংখ্যা ধারণকারী দলের মধ্যে উপস্থিত রয়েছে।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

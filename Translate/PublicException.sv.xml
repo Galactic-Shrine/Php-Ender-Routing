@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Inte hittat</text>
+  <text key="ender.routing.name_unknown">Den namngivna rutten är inte tillgänglig.</text>
+  <text key="ender.routing.attribute_invalid">En deklarerad rutt saknas sin väg, namn eller HTTP-metoder.</text>
+  <text key="ender.routing.fragment_invalid">URL-fragmentet är ogiltigt.</text>
+  <text key="ender.routing.method_required">Rutten kräver minst en HTTP-metod.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Ruttnamnet är ogiltigt eller redan i bruk.</text>
+  <text key="ender.routing.parameter_duplicate">Rutten förklarar samma parameter mer än en gång.</text>
+  <text key="ender.routing.parameter_missing">En nödvändig ruttparameter saknas.</text>
+  <text key="ender.routing.path_invalid">Ruttbanan måste börja med en slash.</text>
+  <text key="ender.routing.pattern_invalid">Ruttmönstret är ogiltigt.</text>
+  <text key="ender.routing.query_invalid">URL-frågan innehåller ett ostödt värde.</text>
+  <text key="ender.routing.query_too_deep">URL-frågan innehåller för många nivåer av häckning.</text>
+</translations>

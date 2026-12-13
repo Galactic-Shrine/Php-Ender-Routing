@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ekki fundið",
+  "ender.routing.name_unknown": "Námskeiðið er ekki til staðar.",
+  "ender.routing.attribute_invalid": "Ákvarðan leið er að missa leið, nafn, eða HTTP leiðir.",
+  "ender.routing.fragment_invalid": "Hugsanlegur URL er óþekkt.",
+  "ender.routing.method_required": "Á leiðinni þarf að minnsta kosti einn HTTP leið.",
+  "ender.routing.name_invalid_or_duplicate": "Nafn ferðarinnar er óþekkt eða er þegar í notkun.",
+  "ender.routing.parameter_duplicate": "Rútinn segir sömu parámeter meira en einu sinni.",
+  "ender.routing.parameter_missing": "Það er nauðsynleg leiðsreglur missað.",
+  "ender.routing.path_invalid": "Ferðin verður að byrja með slash.",
+  "ender.routing.pattern_invalid": "Rútmyndin er óþægilegt.",
+  "ender.routing.query_invalid": "URL spurningin inniheldur ekki stuðlað gildi.",
+  "ender.routing.query_too_deep": "The URL spurningin inniheldur of mörg stig af neytingu."
+}

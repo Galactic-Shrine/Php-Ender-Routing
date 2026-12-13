@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">O nama</text>
+  <text key="ender.routing.name_unknown">O nama go go go go go.</text>
+  <text key="ender.routing.attribute_invalid">O nama go go go go go go go go go go go go go go go go go go go go go.</text>
+  <text key="ender.routing.fragment_invalid">O nama</text>
+  <text key="ender.routing.method_required">O nama o nama o nama.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">O nama go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go go.</text>
+  <text key="ender.routing.parameter_duplicate">O nama o nama o nama o nama</text>
+  <text key="ender.routing.parameter_missing">O nama o nama o nama o nama.</text>
+  <text key="ender.routing.path_invalid">O nama morena morena morena morena</text>
+  <text key="ender.routing.pattern_invalid">O nama</text>
+  <text key="ender.routing.query_invalid">O nama ya URL ya go ya go ya go ya go ya go.</text>
+  <text key="ender.routing.query_too_deep">O nama ya URL ya go ya go ya go ya go.</text>
+</translations>

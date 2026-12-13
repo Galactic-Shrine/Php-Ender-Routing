@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ei leitud</text>
+  <text key="ender.routing.name_unknown">Nimetatud marsruut ei ole kättesaadav.</text>
+  <text key="ender.routing.attribute_invalid">Deklareeritud marsruudil puudub oma tee, nimi või HTTP meetodid.</text>
+  <text key="ender.routing.fragment_invalid">URL- i fragment on vigane.</text>
+  <text key="ender.routing.method_required">Marsruut nõuab vähemalt ühte HTTP meetodit.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Marsruudi nimi on vigane või juba kasutusel.</text>
+  <text key="ender.routing.parameter_duplicate">Marsruut deklareerib sama parameetrit rohkem kui üks kord.</text>
+  <text key="ender.routing.parameter_missing">Nõutav marsruudi parameeter puudub.</text>
+  <text key="ender.routing.path_invalid">Marsruut peab algama kaldkriipsuga.</text>
+  <text key="ender.routing.pattern_invalid">Marsruudi muster on vigane.</text>
+  <text key="ender.routing.query_invalid">URL- i päring sisaldab toetamata väärtust.</text>
+  <text key="ender.routing.query_too_deep">URL-päring sisaldab liiga palju pesitsusastmeid.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ne pronađeno</text>
+  <text key="ender.routing.name_unknown">Nazivani put nije dostupan.</text>
+  <text key="ender.routing.attribute_invalid">Izjavljena staza nedostaje svoje staze, ime ili HTTP metode.</text>
+  <text key="ender.routing.fragment_invalid">Uslovi URL-a su nevažeći.</text>
+  <text key="ender.routing.method_required">Potrebna je barem jedna HTTP metoda.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Naziv putovanja je nevažeći ili već u uporabi.</text>
+  <text key="ender.routing.parameter_duplicate">Cesta izjavljuje isti parametar više od jednom.</text>
+  <text key="ender.routing.parameter_missing">Nedostaje potrebni parametar putovanja.</text>
+  <text key="ender.routing.path_invalid">Cesta mora početi s slashom.</text>
+  <text key="ender.routing.pattern_invalid">Cijela cesta je nevažeća.</text>
+  <text key="ender.routing.query_invalid">URL upit sadrži nepodrženu vrijednost.</text>
+  <text key="ender.routing.query_too_deep">URL upit sadrži previše razina nestanja.</text>
+</translations>

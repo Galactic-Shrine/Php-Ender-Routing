@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">계정 만들기</text>
+  <text key="ender.routing.name_unknown">지정된 경로는 사용할 수 없습니다.</text>
+  <text key="ender.routing.attribute_invalid">선언 된 경로는 경로, 이름 또는 HTTP 방법을 누락합니다.</text>
+  <text key="ender.routing.fragment_invalid">URL 파편은 유효하지 않습니다.</text>
+  <text key="ender.routing.method_required">경로는 적어도 하나의 HTTP 방법이 필요합니다.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">경로 이름은 유효하지 않거나 이미 사용 중입니다.</text>
+  <text key="ender.routing.parameter_duplicate">경로는 같은 매개 변수를 한 번 이상 선언합니다.</text>
+  <text key="ender.routing.parameter_missing">필수 경로 매개변수는 누락됩니다.</text>
+  <text key="ender.routing.path_invalid">루트 경로는 슬래시로 시작해야 합니다.</text>
+  <text key="ender.routing.pattern_invalid">경로 패턴은 유효하지 않습니다.</text>
+  <text key="ender.routing.query_invalid">URL 쿼리는 지원되지 않은 값을 포함합니다.</text>
+  <text key="ender.routing.query_too_deep">URL 쿼리에는 많은 수준의 배열이 포함되어 있습니다.</text>
+</translations>

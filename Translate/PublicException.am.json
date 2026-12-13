@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "አግኝቷል",
+  "ender.routing.name_unknown": "በይነዚህ መንገድ ማግኘት አይችልም.",
+  "ender.routing.attribute_invalid": "አንድ የተመሠረተ ሮለል የሮለል, ስም, ወይም HTTP መሣሪያዎች አግኝቷል.",
+  "ender.routing.fragment_invalid": "የ URL ፎቶ አግኝቷል.",
+  "ender.routing.method_required": "አንድ HTTP መሣሪያ አንድ HTTP መሣሪያ ያስፈልጋል.",
+  "ender.routing.name_invalid_or_duplicate": "የሽያጭ ስም አግኝቷል ወይም በሽያጭ ላይ ነው.",
+  "ender.routing.parameter_duplicate": "የሽያጭ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ ቀጥተኛ",
+  "ender.routing.parameter_missing": "የጉዞ parameters የሚፈልጉ ናቸው.",
+  "ender.routing.path_invalid": "የሽያጭ መንገድ በሽያጭ ጋር የተመሠረተ ነው.",
+  "ender.routing.pattern_invalid": "የጉዞ ሞዴል አግኝቷል.",
+  "ender.routing.query_invalid": "የ URL ፎቶዎች የተወሰነ ጥቅል ያካትታል.",
+  "ender.routing.query_too_deep": "የ URL መስፈርቶች በጣም ብዙ ደረጃዎች ላይ የተወሰነ ነው."
+}

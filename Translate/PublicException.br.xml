@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Ne e e e</text>
+  <text key="ender.routing.name_unknown">D&#x27;aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul aul a</text>
+  <text key="ender.routing.attribute_invalid">Un roth declared is missing its path, name, or HTTP methods.</text>
+  <text key="ender.routing.fragment_invalid">D&#x27;Url-Fragment e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.routing.method_required">D&#x27;un methode HTTP e dat e dat e dat e dat.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">D&#x27;aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.routing.parameter_duplicate">Route declares the same parameter more than once (Route declares the same parameter more than once).</text>
+  <text key="ender.routing.parameter_missing">Un paramèter de route qu&#x27;il e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.routing.path_invalid">Sa&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e&#x27; e</text>
+  <text key="ender.routing.pattern_invalid">Route patterns e&#x27;u an invalid.</text>
+  <text key="ender.routing.query_invalid">D&#x27;Url query e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail.</text>
+  <text key="ender.routing.query_too_deep">D&#x27;Url query e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail.</text>
+</translations>

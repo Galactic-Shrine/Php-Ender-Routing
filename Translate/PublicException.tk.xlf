@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.routing.not_found">
+        <source>ender.routing.not_found</source>
+        <target>Tapylmady</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.name_unknown">
+        <source>ender.routing.name_unknown</source>
+        <target>Görkezilen atly marşrut elýeterli däl.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.fragment_invalid">
+        <source>ender.routing.fragment_invalid</source>
+        <target>URL bölegi nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.method_required">
+        <source>ender.routing.method_required</source>
+        <target>Marşrut üçin azyndan bir HTTP usuly zerur.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.name_invalid_or_duplicate">
+        <source>ender.routing.name_invalid_or_duplicate</source>
+        <target>Marşrutyň ady nädogry ýa-da eýýäm ulanylýar.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.parameter_duplicate">
+        <source>ender.routing.parameter_duplicate</source>
+        <target>Marşrutda şol bir parametr birnäçe gezek yglan edilen.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.parameter_missing">
+        <source>ender.routing.parameter_missing</source>
+        <target>Marşrutyň hökmany parametrleriniň biri ýok.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.path_invalid">
+        <source>ender.routing.path_invalid</source>
+        <target>Marşrutyň ýoly «/» belgisi bilen başlamaly.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.pattern_invalid">
+        <source>ender.routing.pattern_invalid</source>
+        <target>Marşrutyň şablony nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.query_invalid">
+        <source>ender.routing.query_invalid</source>
+        <target>URL talabynda goldanylmaýan baha bar.</target>
+      </trans-unit>
+      <trans-unit id="ender.routing.query_too_deep">
+        <source>ender.routing.query_too_deep</source>
+        <target>URL talabynda iç-içe ýerleşen derejeler aşa köp.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

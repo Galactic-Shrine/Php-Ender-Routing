@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Չինաստանում գտնվել է</text>
+  <text key="ender.routing.name_unknown">Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված՝ Հիմնական հոդված։</text>
+  <text key="ender.routing.attribute_invalid">Ներկայացված ճանապարհը կորցնում է իր ճանապարհը, անունը, կամ HTTP- ի միջոցները:</text>
+  <text key="ender.routing.fragment_invalid">URL-ը սխալ է։</text>
+  <text key="ender.routing.method_required">Ճանապարհորդության համար անհրաժեշտ է առնվազն մեկ HTTP-ն:</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Ճանապարհորդության անունը անպայման է կամ արդեն օգտագործվում է:</text>
+  <text key="ender.routing.parameter_duplicate">Ավելի քան մեկ անգամ ճանապարհը նշում է նույն մանրամասը:</text>
+  <text key="ender.routing.parameter_missing">Անհրաժեշտ ճանապարհային մանրամասը կորցնում է.</text>
+  <text key="ender.routing.path_invalid">Ճանապարհորդությունը պետք է սկսվի քայլով.</text>
+  <text key="ender.routing.pattern_invalid">Ճանապարհորդության քայլը անպայման է.</text>
+  <text key="ender.routing.query_invalid">URL-ի հարցազրույցը կունենա չափազանց աջակցված արժեքը:</text>
+  <text key="ender.routing.query_too_deep">URL-ի հարցազրույցը կունենա շատ քաղցկեղի քանակը:</text>
+</translations>

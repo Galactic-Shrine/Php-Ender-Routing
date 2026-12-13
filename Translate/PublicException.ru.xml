@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Не найдено</text>
+  <text key="ender.routing.name_unknown">Названный маршрут недоступен.</text>
+  <text key="ender.routing.attribute_invalid">Объявленный маршрут не имеет своего пути, имени или методов HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Фрагмент URL является недействительным.</text>
+  <text key="ender.routing.method_required">Маршрут требует как минимум одного HTTP-метода.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Название маршрута является недействительным или уже используется.</text>
+  <text key="ender.routing.parameter_duplicate">Маршрут декларирует один и тот же параметр более одного раза.</text>
+  <text key="ender.routing.parameter_missing">Не хватает необходимого параметра маршрута.</text>
+  <text key="ender.routing.path_invalid">Маршрутный путь должен начинаться со среза.</text>
+  <text key="ender.routing.pattern_invalid">Модель маршрута недействительна.</text>
+  <text key="ender.routing.query_invalid">Запрос URL содержит неподдерживаемое значение.</text>
+  <text key="ender.routing.query_too_deep">Запрос URL содержит слишком много уровней вложенности.</text>
+</translations>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">見つからない</text>
+  <text key="ender.routing.name_unknown">名前付きルートは利用できません。</text>
+  <text key="ender.routing.attribute_invalid">宣言されたルートは、そのパス、名前、またはHTTPメソッドが欠落しています。</text>
+  <text key="ender.routing.fragment_invalid">URL フラグメントは無効です。</text>
+  <text key="ender.routing.method_required">ルートは、少なくとも1つのHTTPメソッドが必要です。</text>
+  <text key="ender.routing.name_invalid_or_duplicate">ルート名は無効です。または既に使用中です。</text>
+  <text key="ender.routing.parameter_duplicate">ルートは同じパラメータを一度に宣言します。</text>
+  <text key="ender.routing.parameter_missing">必須のルートパラメータが欠落しています。</text>
+  <text key="ender.routing.path_invalid">ルートパスはスラッシュで起動する必要があります。</text>
+  <text key="ender.routing.pattern_invalid">ルートパターンは無効です。</text>
+  <text key="ender.routing.query_invalid">URL クエリはサポートされていない値を含んでいます。</text>
+  <text key="ender.routing.query_too_deep">URL クエリには、ネスティングの余りに多くのレベルが含まれています。</text>
+</translations>

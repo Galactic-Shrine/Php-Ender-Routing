@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Níl an Tweet seo ar fáil</text>
+  <text key="ender.routing.name_unknown">Níl an bealach ainmnithe ar fáil.</text>
+  <text key="ender.routing.attribute_invalid">Tá bealach dearbhaithe ar iarraidh a cosán, ainm, nó modhanna HTTP.</text>
+  <text key="ender.routing.fragment_invalid">Is é an ilroinnt URL neamhbhailí.</text>
+  <text key="ender.routing.method_required">Éilíonn an bealach ar a laghad modh HTTP amháin.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Tá an t-ainm bealaigh neamhbhailí nó in úsáid cheana féin.</text>
+  <text key="ender.routing.parameter_duplicate">Dearbhaíonn an bealach an paraiméadar céanna níos mó ná uair amháin.</text>
+  <text key="ender.routing.parameter_missing">Tá paraiméadar bealach is gá ar iarraidh.</text>
+  <text key="ender.routing.path_invalid">Ní mór don cosán bealach tús a chur le Slais.</text>
+  <text key="ender.routing.pattern_invalid">Tá an patrún bealaigh neamhbhailí.</text>
+  <text key="ender.routing.query_invalid">Tá an cheist URL luach gan tacaíocht.</text>
+  <text key="ender.routing.query_too_deep">Tá an cheist URL leibhéil iomarca neadaithe.</text>
+</translations>

@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "לא נמצאו",
+  "ender.routing.name_unknown": "הדרך נקראת אינה זמינה.",
+  "ender.routing.attribute_invalid": "נתיב מוכר חסר את דרכו, שם או שיטות HTTP.",
+  "ender.routing.fragment_invalid": "קטע ה-URL הוא בלתי חוקי.",
+  "ender.routing.method_required": "המסלול דורש לפחות שיטת HTTP אחת.",
+  "ender.routing.name_invalid_or_duplicate": "שם המסלול הוא לא חוקי או כבר בשימוש.",
+  "ender.routing.parameter_duplicate": "הדרך מכריזה על אותו פרמטר יותר מפעם אחת.",
+  "ender.routing.parameter_missing": "פרמטר נתיב הכרחי חסר.",
+  "ender.routing.path_invalid": "הנתיב חייב להתחיל עם slash.",
+  "ender.routing.pattern_invalid": "דפוס המסלול הוא לא חוקי.",
+  "ender.routing.query_invalid": "שאילתת ה-URL מכילה ערך לא נתמך.",
+  "ender.routing.query_too_deep": "שאילתת כתובת האתר מכילה יותר מדי רמות של קינון."
+}

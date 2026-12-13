@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "No se encontró",
+  "ender.routing.name_unknown": "La ruta no está disponible.",
+  "ender.routing.attribute_invalid": "Una ruta declarada falta su camino, nombre o métodos HTTP.",
+  "ender.routing.fragment_invalid": "El fragmento de URL es inválido.",
+  "ender.routing.method_required": "La ruta requiere al menos un método HTTP.",
+  "ender.routing.name_invalid_or_duplicate": "El nombre de la ruta es inválido o ya en uso.",
+  "ender.routing.parameter_duplicate": "La ruta declara el mismo parámetro más de una vez.",
+  "ender.routing.parameter_missing": "Falta un parámetro de ruta requerido.",
+  "ender.routing.path_invalid": "El camino de la ruta debe comenzar con un corte.",
+  "ender.routing.pattern_invalid": "El patrón de ruta es inválido.",
+  "ender.routing.query_invalid": "La consulta URL contiene un valor sin soporte.",
+  "ender.routing.query_too_deep": "La consulta URL contiene demasiados niveles de anidación."
+}

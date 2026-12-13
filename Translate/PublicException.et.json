@@ -1,0 +1,14 @@
+{
+  "ender.routing.not_found": "Ei leitud",
+  "ender.routing.name_unknown": "Nimetatud marsruut ei ole kättesaadav.",
+  "ender.routing.attribute_invalid": "Deklareeritud marsruudil puudub oma tee, nimi või HTTP meetodid.",
+  "ender.routing.fragment_invalid": "URL- i fragment on vigane.",
+  "ender.routing.method_required": "Marsruut nõuab vähemalt ühte HTTP meetodit.",
+  "ender.routing.name_invalid_or_duplicate": "Marsruudi nimi on vigane või juba kasutusel.",
+  "ender.routing.parameter_duplicate": "Marsruut deklareerib sama parameetrit rohkem kui üks kord.",
+  "ender.routing.parameter_missing": "Nõutav marsruudi parameeter puudub.",
+  "ender.routing.path_invalid": "Marsruut peab algama kaldkriipsuga.",
+  "ender.routing.pattern_invalid": "Marsruudi muster on vigane.",
+  "ender.routing.query_invalid": "URL- i päring sisaldab toetamata väärtust.",
+  "ender.routing.query_too_deep": "URL-päring sisaldab liiga palju pesitsusastmeid."
+}

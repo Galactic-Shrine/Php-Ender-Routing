@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Sango</text>
+  <text key="ender.routing.name_unknown">Ruta ya na na na na na na na na.</text>
+  <text key="ender.routing.attribute_invalid">Moko ya moko ya moko ya moko ya moko ya moko ya moko ya moko ya moko.</text>
+  <text key="ender.routing.fragment_invalid">URL ya fango ya fango ya fango ya fango.</text>
+  <text key="ender.routing.method_required">Lelo ya melo ya melo ya melo ya melo ya melo ya melo ya melo ya melo.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">ETENI YA ETENI YA ETENI YA ETENI YA ETENI YA ETENI</text>
+  <text key="ender.routing.parameter_duplicate">Lelo ya melo ya melo ya melo ya melo ya melo.</text>
+  <text key="ender.routing.parameter_missing">ETENI YA MISENI YA MISENI YA MISENI YA MISENI</text>
+  <text key="ender.routing.path_invalid">Ruta ya melo ya melo ya melo ya melo.</text>
+  <text key="ender.routing.pattern_invalid">Lelo ya melo ya melo ya melo.</text>
+  <text key="ender.routing.query_invalid">URL ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko ya ngoko.</text>
+  <text key="ender.routing.query_too_deep">URL-tango ya ngoko ya ngoko ya ngoko.</text>
+</translations>

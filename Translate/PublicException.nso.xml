@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">Moka</text>
+  <text key="ender.routing.name_unknown">Moka ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.routing.attribute_invalid">Moka go go go go go go go go go go go go go go go go go go go go go go.</text>
+  <text key="ender.routing.fragment_invalid">SEO ya SEO ya SEO ya SEO ya SEO.</text>
+  <text key="ender.routing.method_required">Moka ya mola ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Moka ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.routing.parameter_duplicate">Moka ya moka ya moka ya moka ya moka ya moka.</text>
+  <text key="ender.routing.parameter_missing">Moka ya mola ya mola ya mola ya mola ya mola ya mola ya mola.</text>
+  <text key="ender.routing.path_invalid">Moka ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go ya go.</text>
+  <text key="ender.routing.pattern_invalid">Moka ya go go go go go go go go go go go.</text>
+  <text key="ender.routing.query_invalid">SEO ya SEO ya SEO ya SEO ya SEO ya SEO.</text>
+  <text key="ender.routing.query_too_deep">SEO ya SEO ya SEO ya SEO ya SEO.</text>
+</translations>

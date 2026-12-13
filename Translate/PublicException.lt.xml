@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.routing.not_found">@ info: status</text>
+  <text key="ender.routing.name_unknown">Nurodytas maršrutas negalimas.</text>
+  <text key="ender.routing.attribute_invalid">Trūksta paskelbto maršruto, jo kelio, pavadinimo arba HTTP metodų.</text>
+  <text key="ender.routing.fragment_invalid">URL fragmentas neteisingas.</text>
+  <text key="ender.routing.method_required">Maršrutui reikalingas bent vienas HTTP metodas.</text>
+  <text key="ender.routing.name_invalid_or_duplicate">Maršruto pavadinimas neteisingas arba jau naudojamas.</text>
+  <text key="ender.routing.parameter_duplicate">Maršrutas deklaruoja tą patį parametrą daugiau nei vieną kartą.</text>
+  <text key="ender.routing.parameter_missing">Trūksta reikiamo maršruto parametrų.</text>
+  <text key="ender.routing.path_invalid">Maršruto kelias turi prasidėti pasviruoju brūkšniu.</text>
+  <text key="ender.routing.pattern_invalid">Maršruto modelis neteisingas.</text>
+  <text key="ender.routing.query_invalid">URL užklausoje yra nepalaikoma reikšmė.</text>
+  <text key="ender.routing.query_too_deep">URL užklausoje yra per daug lizdų.</text>
+</translations>
